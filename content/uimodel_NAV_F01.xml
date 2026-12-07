@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_F01" info="Fémkereskedelmi/ koncesszori fémkereskedelmi engedély kérelem" mainDocumentId="NAV_F01" major="1" minor="24" mukodesiMod="NORMAL" name="NAV_F01" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi engedély kérelem" webName="NAV_F01" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_F01" info="Fémkereskedelmi/ koncesszori fémkereskedelmi engedély kérelem" mainDocumentId="NAV_F01" major="1" minor="30" mukodesiMod="NORMAL" name="NAV_F01" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi engedély kérelem" webName="NAV_F01" webOnell="false">
     <Form id="NAV_F01" name="NAV_F01" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi engedély kérelem" webName="NAV_F01">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -32,9 +32,6 @@
         </DynamicStructure>
         <DynamicStructure id="120020" maxCount="18">
             <PartIndex fgId="120020" index="0"/>
-        </DynamicStructure>
-        <DynamicStructure id="120145" maxCount="1">
-            <PartIndex fgId="120145" index="0"/>
         </DynamicStructure>
         <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120002" name="Azonosító adatok" wId="FG1">
             <Fid>0A0001E0131ZA</Fid>
@@ -2424,6 +2421,21 @@
             <Fid>13404</Fid>
             <Fid>0FXXXXE0122ZA</Fid>
             <Fid>0FXXXXF0123ZA</Fid>
+            <Fid>120311</Fid>
+            <Fid>0FXXXXG0001LA</Fid>
+            <Fid>0FXXXXG0001MA</Fid>
+            <Fid>0FXXXXG0002LA</Fid>
+            <Fid>0FXXXXG0002MA</Fid>
+            <Fid>0FXXXXG0003LA</Fid>
+            <Fid>0FXXXXG0003MA</Fid>
+            <Fid>0FXXXXG0004LA</Fid>
+            <Fid>0FXXXXG0004MA</Fid>
+            <Fid>0FXXXXG0005LA</Fid>
+            <Fid>0FXXXXG0005MA</Fid>
+            <Fid>0FXXXXG0006LA</Fid>
+            <Fid>0FXXXXG0006MA</Fid>
+            <Fid>0FXXXXG0007LA</Fid>
+            <Fid>0FXXXXG0007MA</Fid>
             <EnabledView>VERTICAL</EnabledView>
             <Layout type="GROUP" wId="FG109_G1">
                 <Layout type="INLINE" wId="FG109_G1_I1">
@@ -2495,6 +2507,114 @@
                     </Layout>
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG109_G1_I1_IGH23">
                         <Field id="0FXXXXC0116ZA" label="Saját tulajdon esetén a tulajdoni hányad - %:" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.TULAJH" webLength="2" wId="FG109_G1_I1_IGH23_F1" calculated="false" default="false" irids="3" maxLength="3" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="true" grid="12" type="INLINE_GROUP_HORIZONTAL">
+                        <Field id="120312" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="12" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG109_G1_I1_IG25">
+                        <Field id="120311" label="Nyitvatartási idő:" mandatory="false" readonly="false" searcher="false" style="text--size-18 text--bold" type="LABEL" webLength="12" wId="FG109_G1_I1_IG25_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Hétfő" type="SUBTITLE" wId="FG109_ST2">
+                <Layout type="GROUP" wId="FG109_ST2_G1">
+                    <Layout type="INLINE" wId="FG109_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST2_G1_I1_IG1">
+                            <Field id="0FXXXXG0001LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.HNYIT" webLength="1" wId="FG109_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST2_G1_I1_IG2">
+                            <Field id="0FXXXXG0001MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.HZAR" webLength="1" wId="FG109_ST2_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                            <Field id="120194" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Kedd" type="SUBTITLE" wId="FG109_ST3">
+                <Layout type="GROUP" wId="FG109_ST3_G1">
+                    <Layout type="INLINE" wId="FG109_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST3_G1_I1_IG1">
+                            <Field id="0FXXXXG0002LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.KNYIT" webLength="1" wId="FG109_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST3_G1_I1_IG2">
+                            <Field id="0FXXXXG0002MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.KZAR" webLength="1" wId="FG109_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                            <Field id="120199" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Szerda" type="SUBTITLE" wId="FG109_ST4">
+                <Layout type="GROUP" wId="FG109_ST4_G1">
+                    <Layout type="INLINE" wId="FG109_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST4_G1_I1_IG1">
+                            <Field id="0FXXXXG0003LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZENYIT" webLength="1" wId="FG109_ST4_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST4_G1_I1_IG2">
+                            <Field id="0FXXXXG0003MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZEZAR" webLength="1" wId="FG109_ST4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                            <Field id="120200" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Csütörtök" type="SUBTITLE" wId="FG109_ST5">
+                <Layout type="GROUP" wId="FG109_ST5_G1">
+                    <Layout type="INLINE" wId="FG109_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST5_G1_I1_IG1">
+                            <Field id="0FXXXXG0004LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.CSNYIT" webLength="1" wId="FG109_ST5_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST5_G1_I1_IG2">
+                            <Field id="0FXXXXG0004MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.CSZAR" webLength="1" wId="FG109_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                            <Field id="120201" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Péntek" type="SUBTITLE" wId="FG109_ST6">
+                <Layout type="GROUP" wId="FG109_ST6_G1">
+                    <Layout type="INLINE" wId="FG109_ST6_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST6_G1_I1_IG1">
+                            <Field id="0FXXXXG0005LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.PNYIT" webLength="1" wId="FG109_ST6_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST6_G1_I1_IG2">
+                            <Field id="0FXXXXG0005MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.PZAR" webLength="1" wId="FG109_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                            <Field id="120203" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Szombat" type="SUBTITLE" wId="FG109_ST7">
+                <Layout type="GROUP" wId="FG109_ST7_G1">
+                    <Layout type="INLINE" wId="FG109_ST7_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST7_G1_I1_IG1">
+                            <Field id="0FXXXXG0006LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZONYIT" webLength="1" wId="FG109_ST7_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST7_G1_I1_IG2">
+                            <Field id="0FXXXXG0006MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZOZAR" webLength="1" wId="FG109_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                            <Field id="120205" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Vasárnap" type="SUBTITLE" wId="FG109_ST8">
+                <Layout type="GROUP" wId="FG109_ST8_G1">
+                    <Layout type="INLINE" wId="FG109_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST8_G1_I1_IG1">
+                            <Field id="0FXXXXG0007LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.VNYIT" webLength="1" wId="FG109_ST8_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG109_ST8_G1_I1_IG2">
+                            <Field id="0FXXXXG0007MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.VZAR" webLength="1" wId="FG109_ST8_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
+                        </Layout>
                     </Layout>
                 </Layout>
             </Layout>
@@ -3472,125 +3592,7 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120191" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="1" nextId="120145" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120145.html" fgroupType="NORMAL" id="120145" name="Nyitvatartási idő" wId="FG157">
-            <Fid>0FXXXXG0001LA</Fid>
-            <Fid>0FXXXXG0001MA</Fid>
-            <Fid>0FXXXXG0002LA</Fid>
-            <Fid>0FXXXXG0002MA</Fid>
-            <Fid>0FXXXXG0003LA</Fid>
-            <Fid>0FXXXXG0003MA</Fid>
-            <Fid>0FXXXXG0004LA</Fid>
-            <Fid>0FXXXXG0004MA</Fid>
-            <Fid>0FXXXXG0005LA</Fid>
-            <Fid>0FXXXXG0005MA</Fid>
-            <Fid>0FXXXXG0006LA</Fid>
-            <Fid>0FXXXXG0006MA</Fid>
-            <Fid>0FXXXXG0007LA</Fid>
-            <Fid>0FXXXXG0007MA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
-            <Layout label="Hétfő" type="SUBTITLE" wId="FG157_ST1">
-                <Layout type="GROUP" wId="FG157_ST1_G1">
-                    <Layout type="INLINE" wId="FG157_ST1_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST1_G1_I1_IG1">
-                            <Field id="0FXXXXG0001LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.HNYIT" webLength="1" wId="FG157_ST1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST1_G1_I1_IG2">
-                            <Field id="0FXXXXG0001MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.HZAR" webLength="1" wId="FG157_ST1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
-                            <Field id="120194" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-            <Layout label="Kedd" type="SUBTITLE" wId="FG157_ST2">
-                <Layout type="GROUP" wId="FG157_ST2_G1">
-                    <Layout type="INLINE" wId="FG157_ST2_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST2_G1_I1_IG1">
-                            <Field id="0FXXXXG0002LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.KNYIT" webLength="1" wId="FG157_ST2_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST2_G1_I1_IG2">
-                            <Field id="0FXXXXG0002MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.KZAR" webLength="1" wId="FG157_ST2_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
-                            <Field id="120199" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-            <Layout label="Szerda" type="SUBTITLE" wId="FG157_ST3">
-                <Layout type="GROUP" wId="FG157_ST3_G1">
-                    <Layout type="INLINE" wId="FG157_ST3_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST3_G1_I1_IG1">
-                            <Field id="0FXXXXG0003LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZENYIT" webLength="1" wId="FG157_ST3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST3_G1_I1_IG2">
-                            <Field id="0FXXXXG0003MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZEZAR" webLength="1" wId="FG157_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
-                            <Field id="120200" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-            <Layout label="Csütörtök" type="SUBTITLE" wId="FG157_ST4">
-                <Layout type="GROUP" wId="FG157_ST4_G1">
-                    <Layout type="INLINE" wId="FG157_ST4_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST4_G1_I1_IG1">
-                            <Field id="0FXXXXG0004LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.CSNYIT" webLength="1" wId="FG157_ST4_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST4_G1_I1_IG2">
-                            <Field id="0FXXXXG0004MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.CSZAR" webLength="1" wId="FG157_ST4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
-                            <Field id="120201" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-            <Layout label="Péntek" type="SUBTITLE" wId="FG157_ST5">
-                <Layout type="GROUP" wId="FG157_ST5_G1">
-                    <Layout type="INLINE" wId="FG157_ST5_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST5_G1_I1_IG1">
-                            <Field id="0FXXXXG0005LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.PNYIT" webLength="1" wId="FG157_ST5_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST5_G1_I1_IG2">
-                            <Field id="0FXXXXG0005MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.PZAR" webLength="1" wId="FG157_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
-                            <Field id="120203" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-            <Layout label="Szombat" type="SUBTITLE" wId="FG157_ST6">
-                <Layout type="GROUP" wId="FG157_ST6_G1">
-                    <Layout type="INLINE" wId="FG157_ST6_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST6_G1_I1_IG1">
-                            <Field id="0FXXXXG0006LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZONYIT" webLength="1" wId="FG157_ST6_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST6_G1_I1_IG2">
-                            <Field id="0FXXXXG0006MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.SZOZAR" webLength="1" wId="FG157_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
-                            <Field id="120205" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-            <Layout label="Vasárnap" type="SUBTITLE" wId="FG157_ST7">
-                <Layout type="GROUP" wId="FG157_ST7_G1">
-                    <Layout type="INLINE" wId="FG157_ST7_G1_I1">
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST7_G1_I1_IG1">
-                            <Field id="0FXXXXG0007LA" label="Nyitás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.VNYIT" webLength="1" wId="FG157_ST7_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                        <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG157_ST7_G1_I1_IG2">
-                            <Field id="0FXXXXG0007MA" label="Zárás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="FER_KER_TELEP.VZAR" webLength="1" wId="FG157_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##:##" maxLength="5" metaType="1"/>
-                        </Layout>
-                    </Layout>
-                </Layout>
-            </Layout>
-        </FieldGroup>
+        <GuiLabel grid="12" id="120311" style="text--size-18 text--bold" label="Nyitvatartási idő:"/>
         <GuiLabel grid="5" id="120004" style="text--size-16 text--bold" label="Teljes engedélykérelemre vonatkozóan:"/>
         <GuiLabel grid="4" id="120211" style="text--size-16 text--bold" label="Telephely használati jogcíme:"/>
         <InputRule irid="1" irule="[A-Z]"/>
@@ -3656,413 +3658,413 @@
             <Msg>Amenyniben az Azonosítási mezőcsoport  Művelet mezőjében a  Megszüntetés (T) kerül jelölésre, úgy aa Pénzforgalmi adatok, a Cégvezető adata, a Kapcsolattartók, a Nyilatkozatok, a Biztosíték adatok, a Csatolt iratok, a Tevékenység Végzés helye, a Kapacitások, az Anyagkísérő okmány aláírói, a Kapcsolattartók, a Nyitvatartási idő mezőcsoportok egyike sem tölthető ki.  (Hibakód=&lt;M102&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
-            <CalcId>101001</CalcId>
-            <CalcId>101002</CalcId>
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
             <Msg>[Pénzforgalmi  mezőcsoport] A Művelet mező és a Bank neve mező mindig kitöltendő. (Hibakód=&lt;M103&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
-            <CalcId>101045</CalcId>
-            <CalcId>101046</CalcId>
-            <CalcId>101047</CalcId>
-            <CalcId>101048</CalcId>
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
             <Msg>A Kapcsolattartók mezőcsoportban az egy sorhoz tartozó valamennyi mező (Neve, E-mail, Tel.szám) kitöltendő.   (Hibakód=&lt;M104&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
-            <CalcId>101072</CalcId>
-            <CalcId>101073</CalcId>
-            <CalcId>101074</CalcId>
-            <CalcId>101075</CalcId>
-            <CalcId>101076</CalcId>
-            <CalcId>101077</CalcId>
-            <CalcId>101078</CalcId>
-            <CalcId>101079</CalcId>
-            <CalcId>101080</CalcId>
-            <CalcId>101081</CalcId>
-            <CalcId>101082</CalcId>
-            <CalcId>101083</CalcId>
-            <CalcId>101084</CalcId>
-            <CalcId>101085</CalcId>
-            <CalcId>101086</CalcId>
-            <CalcId>101087</CalcId>
-            <CalcId>101088</CalcId>
-            <CalcId>101089</CalcId>
-            <CalcId>101090</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100075</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100078</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100080</CalcId>
+            <CalcId>100081</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100088</CalcId>
+            <CalcId>100089</CalcId>
+            <CalcId>100090</CalcId>
+            <CalcId>100091</CalcId>
             <Msg>A Csatolt iratok mezőcsoportban az egy sorhoz tartozó valamennyi mező (Megnevezés, Darabszám) kitöltendő.  (Hibakód=&lt;M105&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101091</CalcId>
-            <CalcId>101092</CalcId>
-            <CalcId>101093</CalcId>
-            <CalcId>101094</CalcId>
-            <CalcId>101095</CalcId>
-            <CalcId>101096</CalcId>
-            <CalcId>101097</CalcId>
-            <CalcId>101098</CalcId>
-            <CalcId>101099</CalcId>
-            <CalcId>101100</CalcId>
-            <CalcId>101101</CalcId>
-            <CalcId>101102</CalcId>
-            <CalcId>101103</CalcId>
-            <CalcId>101104</CalcId>
-            <CalcId>101105</CalcId>
-            <CalcId>101106</CalcId>
-            <CalcId>101107</CalcId>
-            <CalcId>101108</CalcId>
-            <CalcId>101109</CalcId>
-            <CalcId>101110</CalcId>
-            <CalcId>101111</CalcId>
-            <CalcId>101112</CalcId>
-            <CalcId>101113</CalcId>
-            <CalcId>101114</CalcId>
-            <CalcId>101115</CalcId>
-            <CalcId>101116</CalcId>
-            <CalcId>101117</CalcId>
+            <CalcId>100092</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
+            <CalcId>100097</CalcId>
+            <CalcId>100098</CalcId>
+            <CalcId>100099</CalcId>
+            <CalcId>100100</CalcId>
+            <CalcId>100101</CalcId>
+            <CalcId>100102</CalcId>
+            <CalcId>100103</CalcId>
+            <CalcId>100104</CalcId>
+            <CalcId>100105</CalcId>
+            <CalcId>100106</CalcId>
+            <CalcId>100107</CalcId>
+            <CalcId>100108</CalcId>
+            <CalcId>100109</CalcId>
+            <CalcId>100110</CalcId>
+            <CalcId>100111</CalcId>
+            <CalcId>100112</CalcId>
+            <CalcId>100113</CalcId>
+            <CalcId>100114</CalcId>
+            <CalcId>100115</CalcId>
+            <CalcId>100116</CalcId>
+            <CalcId>100117</CalcId>
+            <CalcId>100118</CalcId>
             <Msg>A Kapacitások mezőcsoportban az egy sorhoz tartozó valamennyi mező (Anyag megnevezése, Mennyiség (kg)) kitöltendő.   (Hibakód=&lt;M106&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101118</CalcId>
-            <CalcId>101119</CalcId>
-            <CalcId>101120</CalcId>
-            <CalcId>101121</CalcId>
-            <CalcId>101122</CalcId>
-            <CalcId>101123</CalcId>
-            <CalcId>101124</CalcId>
-            <CalcId>101125</CalcId>
-            <CalcId>101126</CalcId>
-            <CalcId>101127</CalcId>
+            <CalcId>100119</CalcId>
+            <CalcId>100120</CalcId>
+            <CalcId>100121</CalcId>
+            <CalcId>100122</CalcId>
+            <CalcId>100123</CalcId>
+            <CalcId>100124</CalcId>
+            <CalcId>100125</CalcId>
+            <CalcId>100126</CalcId>
+            <CalcId>100127</CalcId>
+            <CalcId>100128</CalcId>
             <Msg>A Kapcsolattartók mezőcsoportban az egy sorhoz tartozó valamennyi mező (Neve, e-mail, Tel.szám) ki kell tölteni. kitöltendő.   (Hibakód=&lt;M108&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101128</CalcId>
-            <CalcId>101129</CalcId>
-            <CalcId>101130</CalcId>
-            <CalcId>101131</CalcId>
-            <CalcId>101132</CalcId>
-            <CalcId>101133</CalcId>
-            <CalcId>101134</CalcId>
+            <CalcId>100129</CalcId>
+            <CalcId>100130</CalcId>
+            <CalcId>100131</CalcId>
+            <CalcId>100132</CalcId>
+            <CalcId>100133</CalcId>
+            <CalcId>100134</CalcId>
+            <CalcId>100135</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban az Érvényesség kezdete mezőben megadott dátum nem lehet nagyobb, mint az Érvényesség vége mezőben megadott dátum.   (Hibakód=&lt;M109&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101135</CalcId>
+            <CalcId>58</CalcId>
             <Msg>Hiánypótlás esetén a Hiánypótlást jelölni kell és a Hivatkozott beküldési azonosító mező is kitöltendő.    (Hibakód=&lt;M110&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101136</CalcId>
+            <CalcId>126</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport  Tevékenység gyakorlásának módja mezőjében a telephely fenntartása (I) került jelölésre és a Tevékenység helye mezőcsoport Művelet mezője kitöltésre került, úgy a a Bérleti szerződés határozott időtartamra, illetve a Bérleti szerződés határozatlan időtartamra, illetve a Saját tulajdon esetén a tulajdoni hányad mezőknek legalább egyike kitöltendő.  (Hibakód=&lt;M094&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="fatalerror">
-            <CalcId>101137</CalcId>
-            <CalcId>101138</CalcId>
-            <CalcId>101139</CalcId>
-            <CalcId>101140</CalcId>
-            <CalcId>101141</CalcId>
-            <CalcId>101142</CalcId>
-            <CalcId>101143</CalcId>
-            <CalcId>101144</CalcId>
-            <CalcId>101145</CalcId>
-            <CalcId>101146</CalcId>
-            <CalcId>101147</CalcId>
-            <CalcId>101148</CalcId>
-            <CalcId>101149</CalcId>
-            <CalcId>101150</CalcId>
-            <CalcId>101151</CalcId>
-            <CalcId>101152</CalcId>
-            <CalcId>101153</CalcId>
-            <CalcId>101154</CalcId>
-            <CalcId>101155</CalcId>
-            <CalcId>101156</CalcId>
-            <CalcId>101157</CalcId>
-            <CalcId>101158</CalcId>
-            <CalcId>101159</CalcId>
-            <CalcId>101160</CalcId>
-            <CalcId>101161</CalcId>
-            <CalcId>101162</CalcId>
-            <CalcId>101163</CalcId>
-            <CalcId>101164</CalcId>
-            <CalcId>101165</CalcId>
-            <CalcId>101166</CalcId>
-            <CalcId>101167</CalcId>
-            <CalcId>101168</CalcId>
-            <CalcId>101169</CalcId>
-            <CalcId>101170</CalcId>
-            <CalcId>101171</CalcId>
-            <CalcId>101172</CalcId>
-            <CalcId>101173</CalcId>
-            <CalcId>101174</CalcId>
+            <CalcId>100136</CalcId>
+            <CalcId>100137</CalcId>
+            <CalcId>100138</CalcId>
+            <CalcId>100139</CalcId>
+            <CalcId>100140</CalcId>
+            <CalcId>100141</CalcId>
+            <CalcId>100142</CalcId>
+            <CalcId>100143</CalcId>
+            <CalcId>100144</CalcId>
+            <CalcId>100145</CalcId>
+            <CalcId>100146</CalcId>
+            <CalcId>100147</CalcId>
+            <CalcId>100148</CalcId>
+            <CalcId>100149</CalcId>
+            <CalcId>100150</CalcId>
+            <CalcId>100151</CalcId>
+            <CalcId>100152</CalcId>
+            <CalcId>100153</CalcId>
+            <CalcId>100154</CalcId>
+            <CalcId>100155</CalcId>
+            <CalcId>100156</CalcId>
+            <CalcId>100157</CalcId>
+            <CalcId>100158</CalcId>
+            <CalcId>100159</CalcId>
+            <CalcId>100160</CalcId>
+            <CalcId>100161</CalcId>
+            <CalcId>100162</CalcId>
+            <CalcId>100163</CalcId>
+            <CalcId>100164</CalcId>
+            <CalcId>100165</CalcId>
+            <CalcId>100166</CalcId>
+            <CalcId>100167</CalcId>
+            <CalcId>100168</CalcId>
+            <CalcId>100169</CalcId>
+            <CalcId>100170</CalcId>
+            <CalcId>100171</CalcId>
+            <CalcId>100172</CalcId>
+            <CalcId>100173</CalcId>
             <Msg>A Pénzforgalmi adatok mezőcsoportban új pénzforgalmi jelzőszám csak akor vihető fel, ha az Azonosítás mezőcsoport Művelet mezőjében Új vagy Módosítás került megjelölésre.  (Hibakód=&lt;M111&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="fatalerror">
-            <CalcId>101175</CalcId>
-            <CalcId>101176</CalcId>
-            <CalcId>101177</CalcId>
-            <CalcId>101178</CalcId>
-            <CalcId>101179</CalcId>
-            <CalcId>101180</CalcId>
-            <CalcId>101181</CalcId>
-            <CalcId>101182</CalcId>
-            <CalcId>101183</CalcId>
-            <CalcId>101184</CalcId>
-            <CalcId>101185</CalcId>
-            <CalcId>101186</CalcId>
-            <CalcId>101187</CalcId>
-            <CalcId>101188</CalcId>
-            <CalcId>101189</CalcId>
-            <CalcId>101190</CalcId>
-            <CalcId>101191</CalcId>
-            <CalcId>101192</CalcId>
-            <CalcId>101193</CalcId>
-            <CalcId>101194</CalcId>
-            <CalcId>101195</CalcId>
-            <CalcId>101196</CalcId>
-            <CalcId>101197</CalcId>
-            <CalcId>101198</CalcId>
-            <CalcId>101199</CalcId>
-            <CalcId>101200</CalcId>
-            <CalcId>101201</CalcId>
-            <CalcId>101202</CalcId>
-            <CalcId>101203</CalcId>
-            <CalcId>101204</CalcId>
-            <CalcId>101205</CalcId>
-            <CalcId>101206</CalcId>
-            <CalcId>101207</CalcId>
-            <CalcId>101208</CalcId>
-            <CalcId>101209</CalcId>
-            <CalcId>101210</CalcId>
-            <CalcId>101211</CalcId>
-            <CalcId>101212</CalcId>
+            <CalcId>100174</CalcId>
+            <CalcId>100175</CalcId>
+            <CalcId>100176</CalcId>
+            <CalcId>100177</CalcId>
+            <CalcId>100178</CalcId>
+            <CalcId>100179</CalcId>
+            <CalcId>100180</CalcId>
+            <CalcId>100181</CalcId>
+            <CalcId>100182</CalcId>
+            <CalcId>100183</CalcId>
+            <CalcId>100184</CalcId>
+            <CalcId>100185</CalcId>
+            <CalcId>100186</CalcId>
+            <CalcId>100187</CalcId>
+            <CalcId>100188</CalcId>
+            <CalcId>100189</CalcId>
+            <CalcId>100190</CalcId>
+            <CalcId>100191</CalcId>
+            <CalcId>100192</CalcId>
+            <CalcId>100193</CalcId>
+            <CalcId>100194</CalcId>
+            <CalcId>100195</CalcId>
+            <CalcId>100196</CalcId>
+            <CalcId>100197</CalcId>
+            <CalcId>100198</CalcId>
+            <CalcId>100199</CalcId>
+            <CalcId>100200</CalcId>
+            <CalcId>100201</CalcId>
+            <CalcId>100202</CalcId>
+            <CalcId>100203</CalcId>
+            <CalcId>100204</CalcId>
+            <CalcId>100205</CalcId>
+            <CalcId>100206</CalcId>
+            <CalcId>100207</CalcId>
+            <CalcId>100208</CalcId>
+            <CalcId>100209</CalcId>
+            <CalcId>100210</CalcId>
+            <CalcId>100211</CalcId>
             <Msg>A Pénzforgalmi adatok mezőcsoportban a pénzforgalmi jelzőszám csak akor szüntethető meg, ha a [Azonosítás mezőcsoport] Művelet mezőjében a Módosítás került megjelölésre. (Hibakód=&lt;M112&gt;)</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
-            <CalcId>101213</CalcId>
-            <CalcId>101214</CalcId>
-            <CalcId>101215</CalcId>
-            <CalcId>101216</CalcId>
-            <CalcId>101217</CalcId>
-            <CalcId>101218</CalcId>
-            <CalcId>101219</CalcId>
+            <CalcId>100212</CalcId>
+            <CalcId>100213</CalcId>
+            <CalcId>100214</CalcId>
+            <CalcId>100215</CalcId>
+            <CalcId>100216</CalcId>
+            <CalcId>100217</CalcId>
+            <CalcId>100218</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban új biztosíték csak akkor vihető fel,  ha az Azonosítás mezőcsoport Művelet mezőjében Új vagy Módosítás került megjelölésre (Hibakód=&lt;M113&gt;)</Msg>
         </Message>
         <Message id="13" msgLevel="fatalerror">
-            <CalcId>101220</CalcId>
-            <CalcId>101221</CalcId>
-            <CalcId>101222</CalcId>
-            <CalcId>101223</CalcId>
-            <CalcId>101224</CalcId>
-            <CalcId>101225</CalcId>
-            <CalcId>101226</CalcId>
+            <CalcId>100219</CalcId>
+            <CalcId>100220</CalcId>
+            <CalcId>100221</CalcId>
+            <CalcId>100222</CalcId>
+            <CalcId>100223</CalcId>
+            <CalcId>100224</CalcId>
+            <CalcId>100225</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban a biztosíték csak akkor szüntethető meg ha az Azonosítás mezőcsoport Művelet mezőjében  Módosítás került megjelölésre.   (Hibakód=&lt;M114&gt;)</Msg>
         </Message>
         <Message id="14" msgLevel="fatalerror">
-            <CalcId>101227</CalcId>
+            <CalcId>288</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport  Tevékenység gyakorlásának módja mezőjében a telephely fenntartása (I) került jelölésre és a Tevékenység helye mezőcsoport Művelet mezője kitöltésre került, úgy a Nyitvatartási idő  kitöltendő.   (Hibakód=&lt;M101&gt;)</Msg>
         </Message>
         <Message id="15" msgLevel="fatalerror">
-            <CalcId>101228</CalcId>
-            <CalcId>101229</CalcId>
-            <CalcId>101230</CalcId>
-            <CalcId>101231</CalcId>
-            <CalcId>101232</CalcId>
-            <CalcId>101233</CalcId>
-            <CalcId>101234</CalcId>
-            <CalcId>101235</CalcId>
-            <CalcId>101236</CalcId>
-            <CalcId>101237</CalcId>
-            <CalcId>101238</CalcId>
-            <CalcId>101239</CalcId>
-            <CalcId>101240</CalcId>
-            <CalcId>101241</CalcId>
-            <CalcId>101242</CalcId>
-            <CalcId>101243</CalcId>
-            <CalcId>101244</CalcId>
-            <CalcId>101245</CalcId>
-            <CalcId>101246</CalcId>
-            <CalcId>101247</CalcId>
-            <CalcId>101248</CalcId>
-            <CalcId>101249</CalcId>
-            <CalcId>101250</CalcId>
-            <CalcId>101251</CalcId>
-            <CalcId>101252</CalcId>
-            <CalcId>101253</CalcId>
-            <CalcId>101254</CalcId>
-            <CalcId>101255</CalcId>
-            <CalcId>101256</CalcId>
-            <CalcId>101257</CalcId>
-            <CalcId>101258</CalcId>
-            <CalcId>101259</CalcId>
-            <CalcId>101260</CalcId>
-            <CalcId>101261</CalcId>
-            <CalcId>101262</CalcId>
-            <CalcId>101263</CalcId>
-            <CalcId>101264</CalcId>
-            <CalcId>101265</CalcId>
+            <CalcId>100226</CalcId>
+            <CalcId>100227</CalcId>
+            <CalcId>100228</CalcId>
+            <CalcId>100229</CalcId>
+            <CalcId>100230</CalcId>
+            <CalcId>100231</CalcId>
+            <CalcId>100232</CalcId>
+            <CalcId>100233</CalcId>
+            <CalcId>100234</CalcId>
+            <CalcId>100235</CalcId>
+            <CalcId>100236</CalcId>
+            <CalcId>100237</CalcId>
+            <CalcId>100238</CalcId>
+            <CalcId>100239</CalcId>
+            <CalcId>100240</CalcId>
+            <CalcId>100241</CalcId>
+            <CalcId>100242</CalcId>
+            <CalcId>100243</CalcId>
+            <CalcId>100244</CalcId>
+            <CalcId>100245</CalcId>
+            <CalcId>100246</CalcId>
+            <CalcId>100247</CalcId>
+            <CalcId>100248</CalcId>
+            <CalcId>100249</CalcId>
+            <CalcId>100250</CalcId>
+            <CalcId>100251</CalcId>
+            <CalcId>100252</CalcId>
+            <CalcId>100253</CalcId>
+            <CalcId>100254</CalcId>
+            <CalcId>100255</CalcId>
+            <CalcId>100256</CalcId>
+            <CalcId>100257</CalcId>
+            <CalcId>100258</CalcId>
+            <CalcId>100259</CalcId>
+            <CalcId>100260</CalcId>
+            <CalcId>100261</CalcId>
+            <CalcId>100262</CalcId>
+            <CalcId>100263</CalcId>
             <Msg>[Pénzforgalmi  mezőcsoport] A Pénzforgalmi jelzőszám mező vagy a Külföldi pénzforgalmi jelzőszám mező kitöltendő. (Hibakód=&lt;M115&gt;)</Msg>
         </Message>
         <Message id="16" msgLevel="fatalerror">
-            <CalcId>101266</CalcId>
-            <CalcId>101267</CalcId>
-            <CalcId>101268</CalcId>
-            <CalcId>101269</CalcId>
-            <CalcId>101270</CalcId>
-            <CalcId>101271</CalcId>
-            <CalcId>101272</CalcId>
+            <CalcId>100264</CalcId>
+            <CalcId>100265</CalcId>
+            <CalcId>100266</CalcId>
+            <CalcId>100267</CalcId>
+            <CalcId>100268</CalcId>
+            <CalcId>100269</CalcId>
+            <CalcId>100270</CalcId>
             <Msg>Biztosíték adatok mezőcsoportban a Pénzforgalmi jelzőszám mező és a Külföldi pénzforgalmi jelzőszám mező egyszere nem tölthető ki. (Hibakód=&lt;M117&gt;)</Msg>
         </Message>
         <Message id="17" msgLevel="fatalerror">
-            <CalcId>101273</CalcId>
-            <CalcId>101274</CalcId>
-            <CalcId>101275</CalcId>
-            <CalcId>101276</CalcId>
-            <CalcId>101277</CalcId>
-            <CalcId>101278</CalcId>
-            <CalcId>101279</CalcId>
+            <CalcId>100271</CalcId>
+            <CalcId>100272</CalcId>
+            <CalcId>100273</CalcId>
+            <CalcId>100274</CalcId>
+            <CalcId>100275</CalcId>
+            <CalcId>100276</CalcId>
+            <CalcId>100277</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban megkezdett sor esetében a Művelet, a Típus, az Összeg, az Érvényesség kezdete mezők kitöltendők. (Hibakód=&lt;M118&gt;)</Msg>
         </Message>
         <Message id="18" msgLevel="fatalerror">
-            <CalcId>101280</CalcId>
-            <CalcId>101281</CalcId>
-            <CalcId>101282</CalcId>
-            <CalcId>101283</CalcId>
-            <CalcId>101284</CalcId>
-            <CalcId>101285</CalcId>
-            <CalcId>101286</CalcId>
+            <CalcId>100278</CalcId>
+            <CalcId>100279</CalcId>
+            <CalcId>100280</CalcId>
+            <CalcId>100281</CalcId>
+            <CalcId>100282</CalcId>
+            <CalcId>100283</CalcId>
+            <CalcId>100284</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban a Pénzforgalmi jelzőszám mező vagy a Külföldi pénzforgalmi jelzőszám mező  kötelezően kitöltendő  bankgarancia esetén! (Hibakód=&lt;M119&gt;)</Msg>
         </Message>
         <Message id="19" msgLevel="fatalerror">
-            <CalcId>101287</CalcId>
+            <CalcId>377</CalcId>
             <Msg>Amennyiben a Tevékenység végzés helye mezőcsoport  Művelet mezője kitöltésre került, úgy  a Hsz. mező, és a Hrsz. Mezők egyike kitöltendő.  (Hibakód=&lt;M092&gt;)</Msg>
         </Message>
         <Message id="20" msgLevel="fatalerror">
-            <CalcId>101288</CalcId>
+            <CalcId>379</CalcId>
             <Msg>Nem kezdhet új lapot, míg az előző lapon üres sorok maradtak. (Hibakód=&lt;379&gt;)</Msg>
         </Message>
         <Message id="21" msgLevel="fatalerror">
-            <CalcId>101289</CalcId>
+            <CalcId>380</CalcId>
             <Msg>Nem kezdhet új lapot, míg az előző lapon üres sorok maradtak. (Hibakód=&lt;380&gt;)</Msg>
         </Message>
         <Message id="22" msgLevel="error">
-            <CalcId>101290</CalcId>
-            <CalcId>101291</CalcId>
-            <CalcId>101292</CalcId>
-            <CalcId>101293</CalcId>
-            <CalcId>101294</CalcId>
-            <CalcId>101295</CalcId>
-            <CalcId>101296</CalcId>
-            <CalcId>101297</CalcId>
-            <CalcId>101298</CalcId>
-            <CalcId>101299</CalcId>
-            <CalcId>101300</CalcId>
-            <CalcId>101301</CalcId>
-            <CalcId>101302</CalcId>
-            <CalcId>101303</CalcId>
-            <CalcId>101304</CalcId>
-            <CalcId>101305</CalcId>
-            <CalcId>101306</CalcId>
-            <CalcId>101307</CalcId>
-            <CalcId>101308</CalcId>
-            <CalcId>101309</CalcId>
-            <CalcId>101310</CalcId>
-            <CalcId>101311</CalcId>
-            <CalcId>101312</CalcId>
-            <CalcId>101313</CalcId>
-            <CalcId>101314</CalcId>
-            <CalcId>101315</CalcId>
-            <CalcId>101316</CalcId>
-            <CalcId>101317</CalcId>
-            <CalcId>101318</CalcId>
-            <CalcId>101319</CalcId>
-            <CalcId>101320</CalcId>
-            <CalcId>101321</CalcId>
-            <CalcId>101322</CalcId>
-            <CalcId>101323</CalcId>
-            <CalcId>101324</CalcId>
-            <CalcId>101325</CalcId>
-            <CalcId>101326</CalcId>
-            <CalcId>101327</CalcId>
+            <CalcId>100285</CalcId>
+            <CalcId>100286</CalcId>
+            <CalcId>100287</CalcId>
+            <CalcId>100288</CalcId>
+            <CalcId>100289</CalcId>
+            <CalcId>100290</CalcId>
+            <CalcId>100291</CalcId>
+            <CalcId>100292</CalcId>
+            <CalcId>100293</CalcId>
+            <CalcId>100294</CalcId>
+            <CalcId>100295</CalcId>
+            <CalcId>100296</CalcId>
+            <CalcId>100297</CalcId>
+            <CalcId>100298</CalcId>
+            <CalcId>100299</CalcId>
+            <CalcId>100300</CalcId>
+            <CalcId>100301</CalcId>
+            <CalcId>100302</CalcId>
+            <CalcId>100303</CalcId>
+            <CalcId>100304</CalcId>
+            <CalcId>100305</CalcId>
+            <CalcId>100306</CalcId>
+            <CalcId>100307</CalcId>
+            <CalcId>100308</CalcId>
+            <CalcId>100309</CalcId>
+            <CalcId>100310</CalcId>
+            <CalcId>100311</CalcId>
+            <CalcId>100312</CalcId>
+            <CalcId>100313</CalcId>
+            <CalcId>100314</CalcId>
+            <CalcId>100315</CalcId>
+            <CalcId>100316</CalcId>
+            <CalcId>100317</CalcId>
+            <CalcId>100318</CalcId>
+            <CalcId>100319</CalcId>
+            <CalcId>100320</CalcId>
+            <CalcId>100321</CalcId>
+            <CalcId>100322</CalcId>
             <Msg>[Pénzforgalmi  mezőcsoport] A Pénzforgalmi jelzőszám mező és a Külföldi pénzforgalmi jelzőszám mező egyszerre nem tölthető ki.  (Hibakód=&lt;M116&gt;)</Msg>
         </Message>
         <Message id="23" msgLevel="warning">
-            <CalcId>101328</CalcId>
-            <CalcId>101329</CalcId>
-            <CalcId>101330</CalcId>
-            <CalcId>101331</CalcId>
-            <CalcId>101332</CalcId>
-            <CalcId>101333</CalcId>
-            <CalcId>101334</CalcId>
-            <CalcId>101335</CalcId>
-            <CalcId>101336</CalcId>
-            <CalcId>101337</CalcId>
+            <CalcId>100323</CalcId>
+            <CalcId>100324</CalcId>
+            <CalcId>100325</CalcId>
+            <CalcId>100326</CalcId>
+            <CalcId>100327</CalcId>
+            <CalcId>100328</CalcId>
+            <CalcId>100329</CalcId>
+            <CalcId>100330</CalcId>
+            <CalcId>100331</CalcId>
+            <CalcId>100332</CalcId>
             <Msg>Az Anyagkísérő okmány aláírói mezőcsoportban az egy sorhoz tartozó valamennyi mező (Neve, Munkaköre, Beosztása) kitöltendő.   (Hibakód=&lt;M107&gt;)</Msg>
         </Message>
         <Message id="24" msgLevel="error">
-            <CalcId>101338</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100333</CalcId>
+            <CalcId>100334</CalcId>
+            <CalcId>100335</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="25" msgLevel="warning">
@@ -4438,22 +4440,43 @@
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Tevékenység gyakorlásának módja mezőjében a Telephely fenntartása nélkül folytatott tevékenység került jelölésre, úgy a Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés kezdő dátuma nem kitöltendő.  (Hibakód=&lt;M134&gt;)</Msg>
         </Message>
         <Message id="111" msgLevel="fatalerror">
+            <CalcId>381</CalcId>
+            <CalcId>382</CalcId>
+            <Msg>A Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés határozott időtartamra kezdő és záró dátuma is kitöltendő. (Hibakód=&lt;M157&gt;)</Msg>
+        </Message>
+        <Message id="112" msgLevel="fatalerror">
+            <CalcId>384</CalcId>
+            <Msg>Amennyiben a Tevékenység végzésének helye mezőcsoport  Művelet mezőjében UJ és a Tevékenység gyakorlásának módja mezőben I került kelölésre, úgy a Bérleti szerződés határozott időtartamra kezdő és záró dátuma, vagy a Bérleti szerződés határozatlan időtartamra mező, vagy a Saját tulajdoni hányad mező kitöltése szükséges. (Hibakód=&lt;M159&gt;)</Msg>
+        </Message>
+        <Message id="113" msgLevel="fatalerror">
             <CalcId>123</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Tevékenység gyakorlásának módja mezőjében a Telephely fenntartása nélkül folytatott tevékenység került jelölésre, úgy a Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés záró dátuma nem kitöltendő.  (Hibakód=&lt;M133&gt;)</Msg>
         </Message>
-        <Message id="112" msgLevel="fatalerror">
+        <Message id="114" msgLevel="fatalerror">
             <CalcId>124</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Tevékenység gyakorlásának módja mezőjében a Telephely fenntartása nélkül folytatott tevékenység került jelölésre, úgy a Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés határozatlan időtartamra jelölés nem alkalmazható.  (Hibakód=&lt;M132&gt;)</Msg>
         </Message>
-        <Message id="113" msgLevel="fatalerror">
+        <Message id="115" msgLevel="fatalerror">
+            <CalcId>387</CalcId>
+            <Msg>A Tevékenység végzésének helye mezőcsoportban vagy a Bérleti szerződés határozott időtartamra dátum mezőit kell kitölteni, vagy a Bérleti szerződés határozatlan időtartamra mezőt kell jelölni! (Hibakód=&lt;M155&gt;)</Msg>
+        </Message>
+        <Message id="116" msgLevel="fatalerror">
             <CalcId>108</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Saját tulajdoni hányad mezőben 0-100 közötti érték adható meg.  (Hibakód=&lt;M145&gt;)</Msg>
         </Message>
-        <Message id="114" msgLevel="fatalerror">
+        <Message id="117" msgLevel="fatalerror">
             <CalcId>125</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Saját tulajdoni hányad mező nem kitöltendő, ha a Tevékenség azonosítása mezőcsoportban a Tevékenység gyakorlásának módja mezőben a Telephely fenntartása nélkül folytatott tevékenység került jelölésre.   (Hibakód=&lt;M146&gt;)</Msg>
         </Message>
-        <Message id="115" msgLevel="fatalerror">
+        <Message id="118" msgLevel="fatalerror">
+            <CalcId>385</CalcId>
+            <Msg>A Tevékenység végzésének helye mezőcsoportban vagy a Bérleti szerződés határozott időtartamra dátum mezőit, illetve a Bérleti szerződés határozatlan időtartamra mezőt vagy a Saját tulajdon esetén a tulajdoni hányad mezőt kell kitölteni.    (Hibakód=&lt;M156&gt;)</Msg>
+        </Message>
+        <Message id="119" msgLevel="fatalerror">
+            <CalcId>386</CalcId>
+            <Msg>A Tevékenység végzésének helye mezőcsoportban a Saját tulajdoni hányad mezőt nem kell kitölteni, ha a Bérleti szerződés határozott időtartamra dátum mezői kitöltésre, vagy a Bérleti szerződés határozatlan időtartamra mező jelölésre kerül. (Hibakód=&lt;M158&gt;)</Msg>
+        </Message>
+        <Message id="120" msgLevel="fatalerror">
             <CalcId>130</CalcId>
             <CalcId>130</CalcId>
             <CalcId>130</CalcId>
@@ -4483,7 +4506,7 @@
             <CalcId>130</CalcId>
             <Msg>A Kapacitások mezőcsoportban  a Kapacitás mennyisége mezőben 0-nál nagyobb mennyiséget kell megadni.  (Hibakód=&lt;M124&gt;)</Msg>
         </Message>
-        <Message id="116" msgLevel="fatalerror">
+        <Message id="121" msgLevel="fatalerror">
             <CalcId>289</CalcId>
             <CalcId>289</CalcId>
             <CalcId>289</CalcId>
@@ -4493,7 +4516,7 @@
             <CalcId>289</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás kezdete mezőben megadott óra. (Hibakód=&lt;M125&gt;)</Msg>
         </Message>
-        <Message id="117" msgLevel="fatalerror">
+        <Message id="122" msgLevel="fatalerror">
             <CalcId>290</CalcId>
             <CalcId>290</CalcId>
             <CalcId>290</CalcId>
@@ -4503,7 +4526,7 @@
             <CalcId>290</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás kezdete mezőben megadott perc.    (Hibakód=&lt;M126&gt;)</Msg>
         </Message>
-        <Message id="118" msgLevel="fatalerror">
+        <Message id="123" msgLevel="fatalerror">
             <CalcId>291</CalcId>
             <CalcId>291</CalcId>
             <CalcId>291</CalcId>
@@ -4513,7 +4536,7 @@
             <CalcId>291</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás vége mezőben megadott óra.    (Hibakód=&lt;M127&gt;)</Msg>
         </Message>
-        <Message id="119" msgLevel="fatalerror">
+        <Message id="124" msgLevel="fatalerror">
             <CalcId>292</CalcId>
             <CalcId>292</CalcId>
             <CalcId>292</CalcId>
@@ -4523,20 +4546,20 @@
             <CalcId>292</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás vége mezőben megadott perc.    (Hibakód=&lt;M128&gt;)</Msg>
         </Message>
-        <Message id="120" msgLevel="fatalerror">
+        <Message id="125" msgLevel="fatalerror">
             <CalcId>330</CalcId>
             <Msg>A Dátum mező hibásan van kitöltve  (Hibakód=&lt;M053&gt;)</Msg>
         </Message>
-        <Message id="121" msgLevel="error">
-            <CalcId>100008</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100014</CalcId>
-            <CalcId>100015</CalcId>
-            <CalcId>100016</CalcId>
-            <CalcId>100017</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100018</CalcId>
+        <Message id="126" msgLevel="error">
+            <CalcId>100340</CalcId>
+            <CalcId>100341</CalcId>
+            <CalcId>100346</CalcId>
+            <CalcId>100347</CalcId>
+            <CalcId>100348</CalcId>
+            <CalcId>100349</CalcId>
+            <CalcId>100342</CalcId>
+            <CalcId>100343</CalcId>
+            <CalcId>100350</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
@@ -4695,7 +4718,6 @@
         <SearchFieldGroupId>120147</SearchFieldGroupId>
         <SearchFieldGroupId>120147</SearchFieldGroupId>
         <SearchFieldGroupId>120147</SearchFieldGroupId>
-        <SearchFieldGroupId>120145</SearchFieldGroupId>
         <SpecDynGroup hasSimpleView="false" id="120125" index="11" name="Tevékenység végzés helye" sdgType="SPEC_DYNGROUP1" webHelp="G_120125.html">
             <Detail chainId="120128" maxCount="27">
                 <fids>0FXXXXD0004BA</fids>
@@ -4864,22 +4886,6 @@
                 <fids>0FXXXXF568A</fids>
                 <fids>0FXXXXF578A</fids>
             </Detail>
-            <Detail chainId="120191" maxCount="1">
-                <fids>0FXXXXG0006LA</fids>
-                <fids>0FXXXXG0007MA</fids>
-                <fids>0FXXXXG0007LA</fids>
-                <fids>0FXXXXG0002LA</fids>
-                <fids>0FXXXXG0003MA</fids>
-                <fids>0FXXXXG0003LA</fids>
-                <fids>0FXXXXG0004MA</fids>
-                <fids>0FXXXXG0004LA</fids>
-                <fids>0FXXXXG0005MA</fids>
-                <fids>0FXXXXG0005LA</fids>
-                <fids>0FXXXXG0006MA</fids>
-                <fids>0FXXXXG0001MA</fids>
-                <fids>0FXXXXG0001LA</fids>
-                <fids>0FXXXXG0002MA</fids>
-            </Detail>
             <dynamicFields>0FXXXXF0022KA</dynamicFields>
             <dynamicFields>0FXXXXE562A</dynamicFields>
             <dynamicFields>0FXXXXG0001LA</dynamicFields>
@@ -4970,8 +4976,8 @@
             <dynamicFields>0FXXXXC0114ZA</dynamicFields>
             <dynamicFields>0FXXXXE557A</dynamicFields>
             <dynamicFields>0FXXXXE545A</dynamicFields>
-            <dynamicFields>0FXXXXD0024AA</dynamicFields>
             <dynamicFields>0FXXXXG0001MA</dynamicFields>
+            <dynamicFields>0FXXXXD0024AA</dynamicFields>
             <dynamicFields>0FXXXXB0102ZA</dynamicFields>
             <dynamicFields>0FXXXXD0009AA</dynamicFields>
             <dynamicFields>0FXXXXF0021HA</dynamicFields>
@@ -5028,6 +5034,7 @@
             <dynamicFields>0FXXXXF0023HA</dynamicFields>
             <dynamicFields>0FXXXXE0005DA</dynamicFields>
             <dynamicFields>0FXXXXE549A</dynamicFields>
+            <dynamicFields>120311</dynamicFields>
             <dynamicFields>0FXXXXC0120ZA</dynamicFields>
             <dynamicFields>0FXXXXD0007IA</dynamicFields>
             <dynamicFields>0FXXXXD0022IA</dynamicFields>
@@ -5077,23 +5084,39 @@
             <dynamicFields>0FXXXXC0107ZA</dynamicFields>
             <dynamicFields>0FXXXXD0001IA</dynamicFields>
             <Header chainId="120126">
-                <KeyFid>0FXXXXC0121ZA</KeyFid>
-                <KeyFid>0FXXXXC0118ZA</KeyFid>
-                <KeyFid>0FXXXXC0120ZA</KeyFid>
-                <KeyFid>0FXXXXC0119ZA</KeyFid>
                 <KeyFid>0FXXXXB0102ZA</KeyFid>
                 <KeyFid>13404</KeyFid>
+                <KeyFid>0FXXXXE0122ZA</KeyFid>
+                <KeyFid>0FXXXXF0123ZA</KeyFid>
                 <KeyFid>0FXXXXC0115ZA</KeyFid>
                 <KeyFid>0FXXXXC0114ZA</KeyFid>
                 <KeyFid>0FXXXXC0113ZA</KeyFid>
+                <KeyFid>0FXXXXG0004LA</KeyFid>
+                <KeyFid>0FXXXXG0004MA</KeyFid>
                 <KeyFid>0FXXXXC0107ZA</KeyFid>
+                <KeyFid>0FXXXXG0001LA</KeyFid>
                 <KeyFid>0FXXXXC0112ZA</KeyFid>
                 <KeyFid>0FXXXXC0111ZA</KeyFid>
+                <KeyFid>0FXXXXG0001MA</KeyFid>
                 <KeyFid>0FXXXXC0108ZA</KeyFid>
+                <KeyFid>0FXXXXG0002LA</KeyFid>
+                <KeyFid>0FXXXXG0002MA</KeyFid>
                 <KeyFid>0FXXXXC0106ZA</KeyFid>
+                <KeyFid>0FXXXXG0005LA</KeyFid>
+                <KeyFid>0FXXXXG0005MA</KeyFid>
+                <KeyFid>0FXXXXG0003LA</KeyFid>
+                <KeyFid>0FXXXXG0003MA</KeyFid>
+                <KeyFid>0FXXXXC0121ZA</KeyFid>
+                <KeyFid>0FXXXXC0118ZA</KeyFid>
+                <KeyFid>0FXXXXG0006LA</KeyFid>
+                <KeyFid>0FXXXXG0006MA</KeyFid>
+                <KeyFid>0FXXXXC0120ZA</KeyFid>
+                <KeyFid>0FXXXXC0119ZA</KeyFid>
                 <KeyFid>0FXXXXC0116ZA</KeyFid>
                 <KeyFid>0FXXXXC0110ZA</KeyFid>
                 <KeyFid>0FXXXXC0109ZA</KeyFid>
+                <KeyFid>0FXXXXG0007LA</KeyFid>
+                <KeyFid>0FXXXXG0007MA</KeyFid>
                 <KeyFid>0FXXXXC00583A</KeyFid>
             </Header>
             <UIPart>
@@ -5104,9 +5127,6 @@
             </UIPart>
             <UIPart>
                 <UIPartItem id="120146" type="DETAIL"/>
-            </UIPart>
-            <UIPart>
-                <UIPartItem id="120191" type="DETAIL"/>
             </UIPart>
         </SpecDynGroup>
         <ValuesList id="-2056025638" index="1">
