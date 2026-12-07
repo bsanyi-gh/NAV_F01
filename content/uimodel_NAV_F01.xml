@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_F01" info="Fémkereskedelmi/ koncesszori fémkereskedelmi engedély kérelem" mainDocumentId="NAV_F01" major="1" minor="30" mukodesiMod="NORMAL" name="NAV_F01" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi engedély kérelem" webName="NAV_F01" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_F01" info="Fémkereskedelmi/ koncesszori fémkereskedelmi engedély kérelem" mainDocumentId="NAV_F01" major="1" minor="31" mukodesiMod="NORMAL" name="NAV_F01" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi engedély kérelem" webName="NAV_F01" webOnell="false">
     <Form id="NAV_F01" name="NAV_F01" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi engedély kérelem" webName="NAV_F01">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -1218,12 +1218,12 @@
                 <Field id="0BXXXXB0102ZA" label="Lapszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F1_LAPSZAM" webLength="1" wId="FG46_V1_F1" calculated="true" default="false" irids="3" mask="##" maxLength="2" metaType="2"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="7" maxCount="1" nextId="120021" toggleSwitch="false" type="DYNAMIC" webHelp="G_120020.html" fgroupType="NORMAL" id="120020" name="Kapcsolattartók adatai" wId="FG47">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="7" maxCount="1" nextId="120021" toggleSwitch="false" type="DYNAMIC" webHelp="G_120020.html" fgroupType="NORMAL" id="120020" name="Kapcsolattartók adatai" wId="FG47">
             <Fid>0C0001D0001DA</Fid>
             <Fid>0C0001D0001AA</Fid>
             <Fid>0C0001D0001BA</Fid>
             <Fid>0C0001D0001CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG47_G1">
                 <Layout type="INLINE" wId="FG47_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG47_G1_I1_IGH1">
@@ -1244,12 +1244,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120022" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120021" name="Kapcsolattartók" wId="FG48">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120022" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120021" name="Kapcsolattartók" wId="FG48">
             <Fid>0C0001D0002DA</Fid>
             <Fid>0C0001D0002AA</Fid>
             <Fid>0C0001D0002BA</Fid>
             <Fid>0C0001D0002CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG48_G1">
                 <Layout type="INLINE" wId="FG48_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG48_G1_I1_IGH1">
@@ -1267,12 +1267,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120023" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120022" name="Kapcsolattartók" wId="FG49">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120023" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120022" name="Kapcsolattartók" wId="FG49">
             <Fid>0C0001D0003DA</Fid>
             <Fid>0C0001D0003AA</Fid>
             <Fid>0C0001D0003BA</Fid>
             <Fid>0C0001D0003CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG49_G1">
                 <Layout type="INLINE" wId="FG49_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG49_G1_I1_IGH1">
@@ -1290,12 +1290,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120024" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120023" name="Kapcsolattartók" wId="FG50">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120024" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120023" name="Kapcsolattartók" wId="FG50">
             <Fid>0C0001D0004DA</Fid>
             <Fid>0C0001D0004AA</Fid>
             <Fid>0C0001D0004BA</Fid>
             <Fid>0C0001D0004CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG50_H1">
                 <Field id="0C0001D0004DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_04" webLength="1" wId="FG50_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1309,12 +1309,12 @@
                 <Field id="0C0001D0004CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_04" webLength="4" wId="FG50_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120025" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120024" name="Kapcsolattartók" wId="FG51">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120025" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120024" name="Kapcsolattartók" wId="FG51">
             <Fid>0C0001D0005DA</Fid>
             <Fid>0C0001D0005AA</Fid>
             <Fid>0C0001D0005BA</Fid>
             <Fid>0C0001D0005CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG51_H1">
                 <Field id="0C0001D0005DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_05" webLength="1" wId="FG51_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1328,12 +1328,12 @@
                 <Field id="0C0001D0005CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_05" webLength="4" wId="FG51_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120026" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120025" name="Kapcsolattartók" wId="FG52">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120026" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120025" name="Kapcsolattartók" wId="FG52">
             <Fid>0C0001D0006DA</Fid>
             <Fid>0C0001D0006AA</Fid>
             <Fid>0C0001D0006BA</Fid>
             <Fid>0C0001D0006CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG52_H1">
                 <Field id="0C0001D0006DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_06" webLength="1" wId="FG52_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1347,12 +1347,12 @@
                 <Field id="0C0001D0006CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_06" webLength="4" wId="FG52_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120027" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120026" name="Kapcsolattartók" wId="FG53">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120027" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120026" name="Kapcsolattartók" wId="FG53">
             <Fid>0C0001D0007DA</Fid>
             <Fid>0C0001D0007AA</Fid>
             <Fid>0C0001D0007BA</Fid>
             <Fid>0C0001D0007CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG53_H1">
                 <Field id="0C0001D0007DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_07" webLength="1" wId="FG53_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1366,12 +1366,12 @@
                 <Field id="0C0001D0007CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_07" webLength="4" wId="FG53_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120028" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120027" name="Kapcsolattartók" wId="FG54">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120028" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120027" name="Kapcsolattartók" wId="FG54">
             <Fid>0C0001D0008DA</Fid>
             <Fid>0C0001D0008AA</Fid>
             <Fid>0C0001D0008BA</Fid>
             <Fid>0C0001D0008CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG54_H1">
                 <Field id="0C0001D0008DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_08" webLength="1" wId="FG54_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1385,12 +1385,12 @@
                 <Field id="0C0001D0008CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_08" webLength="4" wId="FG54_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120029" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120028" name="Kapcsolattartók" wId="FG55">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120029" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120028" name="Kapcsolattartók" wId="FG55">
             <Fid>0C0001D0009DA</Fid>
             <Fid>0C0001D0009AA</Fid>
             <Fid>0C0001D0009BA</Fid>
             <Fid>0C0001D0009CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG55_H1">
                 <Field id="0C0001D0009DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_09" webLength="1" wId="FG55_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1404,12 +1404,12 @@
                 <Field id="0C0001D0009CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_09" webLength="4" wId="FG55_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120030" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120029" name="Kapcsolattartók" wId="FG56">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120030" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120029" name="Kapcsolattartók" wId="FG56">
             <Fid>0C0001D0010DA</Fid>
             <Fid>0C0001D0010AA</Fid>
             <Fid>0C0001D0010BA</Fid>
             <Fid>0C0001D0010CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG56_H1">
                 <Field id="0C0001D0010DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_10" webLength="1" wId="FG56_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1423,12 +1423,12 @@
                 <Field id="0C0001D0010CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_10" webLength="4" wId="FG56_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120031" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120030" name="Kapcsolattartók" wId="FG57">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120031" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120030" name="Kapcsolattartók" wId="FG57">
             <Fid>0C0001D0011DA</Fid>
             <Fid>0C0001D0011AA</Fid>
             <Fid>0C0001D0011BA</Fid>
             <Fid>0C0001D0011CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG57_H1">
                 <Field id="0C0001D0011DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_11" webLength="1" wId="FG57_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1442,12 +1442,12 @@
                 <Field id="0C0001D0011CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_11" webLength="4" wId="FG57_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120032" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120031" name="Kapcsolattartók" wId="FG58">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120032" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120031" name="Kapcsolattartók" wId="FG58">
             <Fid>0C0001D0012DA</Fid>
             <Fid>0C0001D0012AA</Fid>
             <Fid>0C0001D0012BA</Fid>
             <Fid>0C0001D0012CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG58_H1">
                 <Field id="0C0001D0012DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_12" webLength="1" wId="FG58_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1461,12 +1461,12 @@
                 <Field id="0C0001D0012CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_12" webLength="4" wId="FG58_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120033" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120032" name="Kapcsolattartók" wId="FG59">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120033" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120032" name="Kapcsolattartók" wId="FG59">
             <Fid>0C0001D0013DA</Fid>
             <Fid>0C0001D0013AA</Fid>
             <Fid>0C0001D0013BA</Fid>
             <Fid>0C0001D0013CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG59_H1">
                 <Field id="0C0001D0013DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_13" webLength="1" wId="FG59_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1480,12 +1480,12 @@
                 <Field id="0C0001D0013CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_13" webLength="4" wId="FG59_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120034" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120033" name="Kapcsolattartók" wId="FG60">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120034" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120033" name="Kapcsolattartók" wId="FG60">
             <Fid>0C0001D0014DA</Fid>
             <Fid>0C0001D0014AA</Fid>
             <Fid>0C0001D0014BA</Fid>
             <Fid>0C0001D0014CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG60_H1">
                 <Field id="0C0001D0014DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_14" webLength="1" wId="FG60_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1499,12 +1499,12 @@
                 <Field id="0C0001D0014CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_14" webLength="4" wId="FG60_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120035" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120034" name="Kapcsolattartók" wId="FG61">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120035" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120034" name="Kapcsolattartók" wId="FG61">
             <Fid>0C0001D0015DA</Fid>
             <Fid>0C0001D0015AA</Fid>
             <Fid>0C0001D0015BA</Fid>
             <Fid>0C0001D0015CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG61_H1">
                 <Field id="0C0001D0015DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_15" webLength="1" wId="FG61_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1518,12 +1518,12 @@
                 <Field id="0C0001D0015CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_15" webLength="4" wId="FG61_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120036" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120035" name="Kapcsolattartók" wId="FG62">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120036" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120035" name="Kapcsolattartók" wId="FG62">
             <Fid>0C0001D0016DA</Fid>
             <Fid>0C0001D0016AA</Fid>
             <Fid>0C0001D0016BA</Fid>
             <Fid>0C0001D0016CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG62_H1">
                 <Field id="0C0001D0016DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_16" webLength="1" wId="FG62_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1537,12 +1537,12 @@
                 <Field id="0C0001D0016CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_16" webLength="4" wId="FG62_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120037" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120036" name="Kapcsolattartók" wId="FG63">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120037" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120036" name="Kapcsolattartók" wId="FG63">
             <Fid>0C0001D0017DA</Fid>
             <Fid>0C0001D0017AA</Fid>
             <Fid>0C0001D0017BA</Fid>
             <Fid>0C0001D0017CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG63_H1">
                 <Field id="0C0001D0017DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_17" webLength="1" wId="FG63_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -1556,12 +1556,12 @@
                 <Field id="0C0001D0017CA" label="Tel.szám" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_FER_KER_SZADAT.TELSZ_17" webLength="4" wId="FG63_H4_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120019" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120020" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120037" name="Kapcsolattartók" wId="FG64">
+        <FieldGroup chainId="120019" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="1" nextId="120020" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120037" name="Kapcsolattartók" wId="FG64">
             <Fid>0C0001D0018DA</Fid>
             <Fid>0C0001D0018AA</Fid>
             <Fid>0C0001D0018BA</Fid>
             <Fid>0C0001D0018CA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="HORIZONTAL" wId="FG64_H1">
                 <Field id="0C0001D0018DA" label="Sorsz." labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="F2_SORSZ_18" webLength="1" wId="FG64_H1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
             </Layout>
@@ -2619,11 +2619,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120138" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120137.html" fgroupType="NORMAL" id="120137" name="Kapacitások" wId="FG110">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120138" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120137.html" fgroupType="NORMAL" id="120137" name="Kapacitások" wId="FG110">
             <Fid>0FXXXXD0001IA</Fid>
             <Fid>0FXXXXD0001AA</Fid>
             <Fid>0FXXXXD0001BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG110_G1">
                 <Layout type="INLINE" wId="FG110_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG110_G1_I1_IGH1">
@@ -2638,11 +2638,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120139" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120138" name="Mezőcsoport" wId="FG111">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120139" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120138" name="Mezőcsoport" wId="FG111">
             <Fid>0FXXXXD0002IA</Fid>
             <Fid>0FXXXXD0002AA</Fid>
             <Fid>0FXXXXD0002BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG111_G1">
                 <Layout type="INLINE" wId="FG111_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG111_G1_I1_IGH1">
@@ -2657,11 +2657,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120148" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120139" name="Mezőcsoport" wId="FG112">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120148" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120139" name="Mezőcsoport" wId="FG112">
             <Fid>0FXXXXD0003IA</Fid>
             <Fid>0FXXXXD0003AA</Fid>
             <Fid>0FXXXXD0003BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG112_G1">
                 <Layout type="INLINE" wId="FG112_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG112_G1_I1_IGH1">
@@ -2676,11 +2676,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120149" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120148" name="Mezőcsoport" wId="FG113">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120149" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120148" name="Mezőcsoport" wId="FG113">
             <Fid>0FXXXXD0004IA</Fid>
             <Fid>0FXXXXD0004AA</Fid>
             <Fid>0FXXXXD0004BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG113_G1">
                 <Layout type="INLINE" wId="FG113_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG113_G1_I1_IGH1">
@@ -2695,11 +2695,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120150" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120149" name="Mezőcsoport" wId="FG114">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120150" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120149" name="Mezőcsoport" wId="FG114">
             <Fid>0FXXXXD0005IA</Fid>
             <Fid>0FXXXXD0005AA</Fid>
             <Fid>0FXXXXD0005BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG114_G1">
                 <Layout type="INLINE" wId="FG114_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG114_G1_I1_IGH1">
@@ -2714,11 +2714,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120152" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120150" name="Mezőcsoport" wId="FG115">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120152" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120150" name="Mezőcsoport" wId="FG115">
             <Fid>0FXXXXD0006IA</Fid>
             <Fid>0FXXXXD0006AA</Fid>
             <Fid>0FXXXXD0006BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG115_G1">
                 <Layout type="INLINE" wId="FG115_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG115_G1_I1_IGH1">
@@ -2733,11 +2733,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120153" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120152" name="Mezőcsoport" wId="FG116">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120153" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120152" name="Mezőcsoport" wId="FG116">
             <Fid>0FXXXXD0007IA</Fid>
             <Fid>0FXXXXD0007AA</Fid>
             <Fid>0FXXXXD0007BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG116_G1">
                 <Layout type="INLINE" wId="FG116_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG116_G1_I1_IGH1">
@@ -2752,11 +2752,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120154" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120153" name="Mezőcsoport" wId="FG117">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120154" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120153" name="Mezőcsoport" wId="FG117">
             <Fid>0FXXXXD0008IA</Fid>
             <Fid>0FXXXXD0008AA</Fid>
             <Fid>0FXXXXD0008BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG117_G1">
                 <Layout type="INLINE" wId="FG117_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG117_G1_I1_IGH1">
@@ -2771,11 +2771,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120155" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120154" name="Mezőcsoport" wId="FG118">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120155" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120154" name="Mezőcsoport" wId="FG118">
             <Fid>0FXXXXD0009IA</Fid>
             <Fid>0FXXXXD0009AA</Fid>
             <Fid>0FXXXXD0009BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG118_G1">
                 <Layout type="INLINE" wId="FG118_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG118_G1_I1_IGH1">
@@ -2790,11 +2790,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120157" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120155" name="Mezőcsoport" wId="FG119">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120157" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120155" name="Mezőcsoport" wId="FG119">
             <Fid>0FXXXXD0010IA</Fid>
             <Fid>0FXXXXD0010AA</Fid>
             <Fid>0FXXXXD0010BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG119_G1">
                 <Layout type="INLINE" wId="FG119_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG119_G1_I1_IGH1">
@@ -2809,11 +2809,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120158" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120157" name="Mezőcsoport" wId="FG120">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120158" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120157" name="Mezőcsoport" wId="FG120">
             <Fid>0FXXXXD0011IA</Fid>
             <Fid>0FXXXXD0011AA</Fid>
             <Fid>0FXXXXD0011BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG120_G1">
                 <Layout type="INLINE" wId="FG120_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG120_G1_I1_IGH1">
@@ -2828,11 +2828,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120159" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120158" name="Mezőcsoport" wId="FG121">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120159" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120158" name="Mezőcsoport" wId="FG121">
             <Fid>0FXXXXD0012IA</Fid>
             <Fid>0FXXXXD0012AA</Fid>
             <Fid>0FXXXXD0012BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG121_G1">
                 <Layout type="INLINE" wId="FG121_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG121_G1_I1_IGH1">
@@ -2847,11 +2847,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120160" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120159" name="Mezőcsoport" wId="FG122">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120160" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120159" name="Mezőcsoport" wId="FG122">
             <Fid>0FXXXXD0013IA</Fid>
             <Fid>0FXXXXD0013AA</Fid>
             <Fid>0FXXXXD0013BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG122_G1">
                 <Layout type="INLINE" wId="FG122_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG122_G1_I1_IGH1">
@@ -2866,11 +2866,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120161" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120160" name="Mezőcsoport" wId="FG123">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120161" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120160" name="Mezőcsoport" wId="FG123">
             <Fid>0FXXXXD0014IA</Fid>
             <Fid>0FXXXXD0014AA</Fid>
             <Fid>0FXXXXD0014BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG123_G1">
                 <Layout type="INLINE" wId="FG123_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG123_G1_I1_IGH1">
@@ -2885,11 +2885,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120162" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120161" name="Mezőcsoport" wId="FG124">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120162" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120161" name="Mezőcsoport" wId="FG124">
             <Fid>0FXXXXD0015IA</Fid>
             <Fid>0FXXXXD0015AA</Fid>
             <Fid>0FXXXXD0015BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG124_G1">
                 <Layout type="INLINE" wId="FG124_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG124_G1_I1_IGH1">
@@ -2904,11 +2904,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120163" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120162" name="Mezőcsoport" wId="FG125">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120163" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120162" name="Mezőcsoport" wId="FG125">
             <Fid>0FXXXXD0016IA</Fid>
             <Fid>0FXXXXD0016AA</Fid>
             <Fid>0FXXXXD0016BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG125_G1">
                 <Layout type="INLINE" wId="FG125_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG125_G1_I1_IGH1">
@@ -2923,11 +2923,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120164" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120163" name="Mezőcsoport" wId="FG126">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120164" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120163" name="Mezőcsoport" wId="FG126">
             <Fid>0FXXXXD0017IA</Fid>
             <Fid>0FXXXXD0017AA</Fid>
             <Fid>0FXXXXD0017BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG126_G1">
                 <Layout type="INLINE" wId="FG126_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG126_G1_I1_IGH1">
@@ -2942,11 +2942,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120165" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120164" name="Mezőcsoport" wId="FG127">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120165" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120164" name="Mezőcsoport" wId="FG127">
             <Fid>0FXXXXD0018IA</Fid>
             <Fid>0FXXXXD0018AA</Fid>
             <Fid>0FXXXXD0018BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG127_G1">
                 <Layout type="INLINE" wId="FG127_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG127_G1_I1_IGH1">
@@ -2961,11 +2961,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120166" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120165" name="Mezőcsoport" wId="FG128">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120166" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120165" name="Mezőcsoport" wId="FG128">
             <Fid>0FXXXXD0019IA</Fid>
             <Fid>0FXXXXD0019AA</Fid>
             <Fid>0FXXXXD0019BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG128_G1">
                 <Layout type="INLINE" wId="FG128_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG128_G1_I1_IGH1">
@@ -2980,11 +2980,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120167" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120166" name="Mezőcsoport" wId="FG129">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120167" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120166" name="Mezőcsoport" wId="FG129">
             <Fid>0FXXXXD0020IA</Fid>
             <Fid>0FXXXXD0020AA</Fid>
             <Fid>0FXXXXD0020BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG129_G1">
                 <Layout type="INLINE" wId="FG129_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG129_G1_I1_IGH1">
@@ -2999,11 +2999,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120168" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120167" name="Mezőcsoport" wId="FG130">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120168" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120167" name="Mezőcsoport" wId="FG130">
             <Fid>0FXXXXD0021IA</Fid>
             <Fid>0FXXXXD0021AA</Fid>
             <Fid>0FXXXXD0021BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG130_G1">
                 <Layout type="INLINE" wId="FG130_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG130_G1_I1_IGH1">
@@ -3018,11 +3018,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120169" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120168" name="Mezőcsoport" wId="FG131">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120169" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120168" name="Mezőcsoport" wId="FG131">
             <Fid>0FXXXXD0022IA</Fid>
             <Fid>0FXXXXD0022AA</Fid>
             <Fid>0FXXXXD0022BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG131_G1">
                 <Layout type="INLINE" wId="FG131_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG131_G1_I1_IGH1">
@@ -3037,11 +3037,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120170" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120169" name="Mezőcsoport" wId="FG132">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120170" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120169" name="Mezőcsoport" wId="FG132">
             <Fid>0FXXXXD0023IA</Fid>
             <Fid>0FXXXXD0023AA</Fid>
             <Fid>0FXXXXD0023BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG132_G1">
                 <Layout type="INLINE" wId="FG132_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG132_G1_I1_IGH1">
@@ -3056,11 +3056,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120171" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120170" name="Mezőcsoport" wId="FG133">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120171" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120170" name="Mezőcsoport" wId="FG133">
             <Fid>0FXXXXD0024IA</Fid>
             <Fid>0FXXXXD0024AA</Fid>
             <Fid>0FXXXXD0024BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG133_G1">
                 <Layout type="INLINE" wId="FG133_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG133_G1_I1_IGH1">
@@ -3075,11 +3075,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120172" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120171" name="Mezőcsoport" wId="FG134">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120172" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120171" name="Mezőcsoport" wId="FG134">
             <Fid>0FXXXXD0025IA</Fid>
             <Fid>0FXXXXD0025AA</Fid>
             <Fid>0FXXXXD0025BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG134_G1">
                 <Layout type="INLINE" wId="FG134_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG134_G1_I1_IGH1">
@@ -3094,11 +3094,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120173" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120172" name="Mezőcsoport" wId="FG135">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120173" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120172" name="Mezőcsoport" wId="FG135">
             <Fid>0FXXXXD0026IA</Fid>
             <Fid>0FXXXXD0026AA</Fid>
             <Fid>0FXXXXD0026BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG135_G1">
                 <Layout type="INLINE" wId="FG135_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG135_G1_I1_IGH1">
@@ -3113,11 +3113,11 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120128" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120137" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120173" name="Mezőcsoport" wId="FG136">
+        <FieldGroup chainId="120128" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="27" nextId="120137" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120173" name="Mezőcsoport" wId="FG136">
             <Fid>0FXXXXD0027IA</Fid>
             <Fid>0FXXXXD0027AA</Fid>
             <Fid>0FXXXXD0027BA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG136_G1">
                 <Layout type="INLINE" wId="FG136_G1_I1">
                     <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG136_G1_I1_IGH1">
@@ -3132,12 +3132,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120143" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120142.html" fgroupType="NORMAL" id="120142" name="Anyagkísérő okmány aláírói" wId="FG137">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120143" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120142.html" fgroupType="NORMAL" id="120142" name="Anyagkísérő okmány aláírói" wId="FG137">
             <Fid>0FXXXXE0001JA</Fid>
             <Fid>0FXXXXE0001CA</Fid>
             <Fid>0FXXXXE0001DA</Fid>
             <Fid>0FXXXXE0001EA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG137_G1">
                 <Layout type="INLINE" wId="FG137_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG137_G1_I1_IG1">
@@ -3155,12 +3155,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120174" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120143" name="Mezőcsoport" wId="FG138">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120174" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120143" name="Mezőcsoport" wId="FG138">
             <Fid>0FXXXXE0002JA</Fid>
             <Fid>0FXXXXE0002CA</Fid>
             <Fid>0FXXXXE0002DA</Fid>
             <Fid>0FXXXXE0002EA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG138_G1">
                 <Layout type="INLINE" wId="FG138_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG138_G1_I1_IG1">
@@ -3178,12 +3178,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120175" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120174" name="Mezőcsoport" wId="FG139">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120175" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120174" name="Mezőcsoport" wId="FG139">
             <Fid>0FXXXXE0003JA</Fid>
             <Fid>0FXXXXE0003CA</Fid>
             <Fid>0FXXXXE0003DA</Fid>
             <Fid>0FXXXXE0003EA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG139_G1">
                 <Layout type="INLINE" wId="FG139_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG139_G1_I1_IG1">
@@ -3201,12 +3201,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120176" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120175" name="Mezőcsoport" wId="FG140">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120176" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120175" name="Mezőcsoport" wId="FG140">
             <Fid>0FXXXXE0004JA</Fid>
             <Fid>0FXXXXE0004CA</Fid>
             <Fid>0FXXXXE0004DA</Fid>
             <Fid>0FXXXXE0004EA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG140_G1">
                 <Layout type="INLINE" wId="FG140_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG140_G1_I1_IG1">
@@ -3224,12 +3224,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120177" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120176" name="Mezőcsoport" wId="FG141">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120177" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120176" name="Mezőcsoport" wId="FG141">
             <Fid>0FXXXXE0005JA</Fid>
             <Fid>0FXXXXE0005CA</Fid>
             <Fid>0FXXXXE0005DA</Fid>
             <Fid>0FXXXXE0005EA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG141_G1">
                 <Layout type="INLINE" wId="FG141_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG141_G1_I1_IG1">
@@ -3247,12 +3247,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120178" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120177" name="Mezőcsoport" wId="FG142">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120178" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120177" name="Mezőcsoport" wId="FG142">
             <Fid>0FXXXXE548A</Fid>
             <Fid>0FXXXXE545A</Fid>
             <Fid>0FXXXXE546A</Fid>
             <Fid>0FXXXXE547A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG142_G1">
                 <Layout type="INLINE" wId="FG142_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG142_G1_I1_IG1">
@@ -3270,12 +3270,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120179" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120178" name="Mezőcsoport" wId="FG143">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120179" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120178" name="Mezőcsoport" wId="FG143">
             <Fid>0FXXXXE552A</Fid>
             <Fid>0FXXXXE549A</Fid>
             <Fid>0FXXXXE550A</Fid>
             <Fid>0FXXXXE551A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG143_G1">
                 <Layout type="INLINE" wId="FG143_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG143_G1_I1_IG1">
@@ -3293,12 +3293,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120180" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120179" name="Mezőcsoport" wId="FG144">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120180" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120179" name="Mezőcsoport" wId="FG144">
             <Fid>0FXXXXE556A</Fid>
             <Fid>0FXXXXE553A</Fid>
             <Fid>0FXXXXE554A</Fid>
             <Fid>0FXXXXE555A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG144_G1">
                 <Layout type="INLINE" wId="FG144_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG144_G1_I1_IG1">
@@ -3316,12 +3316,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120181" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120180" name="Mezőcsoport" wId="FG145">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120181" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120180" name="Mezőcsoport" wId="FG145">
             <Fid>0FXXXXE560A</Fid>
             <Fid>0FXXXXE557A</Fid>
             <Fid>0FXXXXE558A</Fid>
             <Fid>0FXXXXE559A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG145_G1">
                 <Layout type="INLINE" wId="FG145_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG145_G1_I1_IG1">
@@ -3339,12 +3339,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120140" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120142" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120181" name="Mezőcsoport" wId="FG146">
+        <FieldGroup chainId="120140" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120142" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120181" name="Mezőcsoport" wId="FG146">
             <Fid>0FXXXXE564A</Fid>
             <Fid>0FXXXXE561A</Fid>
             <Fid>0FXXXXE562A</Fid>
             <Fid>0FXXXXE563A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG146_G1">
                 <Layout type="INLINE" wId="FG146_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG146_G1_I1_IG1">
@@ -3362,12 +3362,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120182" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120147.html" fgroupType="NORMAL" id="120147" name="Kapcsolattartók" wId="FG147">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120182" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" webHelp="G_120147.html" fgroupType="NORMAL" id="120147" name="Kapcsolattartók" wId="FG147">
             <Fid>0FXXXXF0021KA</Fid>
             <Fid>0FXXXXF0021FA</Fid>
             <Fid>0FXXXXF0021GA</Fid>
             <Fid>0FXXXXF0021HA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG147_G1">
                 <Layout type="INLINE" wId="FG147_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG147_G1_I1_IG1">
@@ -3385,12 +3385,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120183" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120182" name="Mezőcsoport" wId="FG148">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120183" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120182" name="Mezőcsoport" wId="FG148">
             <Fid>0FXXXXF0022KA</Fid>
             <Fid>0FXXXXF0022FA</Fid>
             <Fid>0FXXXXF0022GA</Fid>
             <Fid>0FXXXXF0022HA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG148_G1">
                 <Layout type="INLINE" wId="FG148_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG148_G1_I1_IG1">
@@ -3408,12 +3408,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120184" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120183" name="Mezőcsoport" wId="FG149">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120184" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120183" name="Mezőcsoport" wId="FG149">
             <Fid>0FXXXXF0023KA</Fid>
             <Fid>0FXXXXF0023FA</Fid>
             <Fid>0FXXXXF0023GA</Fid>
             <Fid>0FXXXXF0023HA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG149_G1">
                 <Layout type="INLINE" wId="FG149_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG149_G1_I1_IG1">
@@ -3431,12 +3431,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120185" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120184" name="Mezőcsoport" wId="FG150">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120185" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120184" name="Mezőcsoport" wId="FG150">
             <Fid>0FXXXXF0024KA</Fid>
             <Fid>0FXXXXF0024FA</Fid>
             <Fid>0FXXXXF0024GA</Fid>
             <Fid>0FXXXXF0024HA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG150_G1">
                 <Layout type="INLINE" wId="FG150_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG150_G1_I1_IG1">
@@ -3454,12 +3454,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120186" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120185" name="Mezőcsoport" wId="FG151">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120186" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120185" name="Mezőcsoport" wId="FG151">
             <Fid>0FXXXXF0025KA</Fid>
             <Fid>0FXXXXF0025FA</Fid>
             <Fid>0FXXXXF0025GA</Fid>
             <Fid>0FXXXXF0025HA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG151_G1">
                 <Layout type="INLINE" wId="FG151_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG151_G1_I1_IG1">
@@ -3477,12 +3477,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120187" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120186" name="Mezőcsoport" wId="FG152">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120187" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120186" name="Mezőcsoport" wId="FG152">
             <Fid>0FXXXXF0026KA</Fid>
             <Fid>0FXXXXF0026FA</Fid>
             <Fid>0FXXXXF0026GA</Fid>
             <Fid>0FXXXXF0026HA</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG152_G1">
                 <Layout type="INLINE" wId="FG152_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG152_G1_I1_IG1">
@@ -3500,12 +3500,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120188" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120187" name="Mezőcsoport" wId="FG153">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120188" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120187" name="Mezőcsoport" wId="FG153">
             <Fid>0FXXXXF568A</Fid>
             <Fid>0FXXXXF565A</Fid>
             <Fid>0FXXXXF566A</Fid>
             <Fid>0FXXXXF567A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG153_G1">
                 <Layout type="INLINE" wId="FG153_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG153_G1_I1_IG1">
@@ -3523,12 +3523,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120189" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120188" name="Mezőcsoport" wId="FG154">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120189" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120188" name="Mezőcsoport" wId="FG154">
             <Fid>0FXXXXF572A</Fid>
             <Fid>0FXXXXF569A</Fid>
             <Fid>0FXXXXF570A</Fid>
             <Fid>0FXXXXF571A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG154_G1">
                 <Layout type="INLINE" wId="FG154_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG154_G1_I1_IG1">
@@ -3546,12 +3546,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120190" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120189" name="Mezőcsoport" wId="FG155">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120190" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120189" name="Mezőcsoport" wId="FG155">
             <Fid>0FXXXXF576A</Fid>
             <Fid>0FXXXXF573A</Fid>
             <Fid>0FXXXXF574A</Fid>
             <Fid>0FXXXXF575A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG155_G1">
                 <Layout type="INLINE" wId="FG155_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG155_G1_I1_IG1">
@@ -3569,12 +3569,12 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120146" chainView="VERTICAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120147" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120190" name="Mezőcsoport" wId="FG156">
+        <FieldGroup chainId="120146" chainView="HORIZONTAL" clientSdgId="120125" defaultGroup="false" index="-1" maxCount="10" nextId="120147" sdgId="120125" sdgRole="DETAIL" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120190" name="Mezőcsoport" wId="FG156">
             <Fid>0FXXXXF580A</Fid>
             <Fid>0FXXXXF577A</Fid>
             <Fid>0FXXXXF578A</Fid>
             <Fid>0FXXXXF579A</Fid>
-            <EnabledView>VERTICAL</EnabledView>
+            <EnabledView>HORIZONTAL</EnabledView>
             <Layout type="GROUP" wId="FG156_G1">
                 <Layout type="INLINE" wId="FG156_G1_I1">
                     <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG156_G1_I1_IG1">
@@ -3655,6 +3655,11 @@
             <CalcId>340</CalcId>
             <CalcId>341</CalcId>
             <CalcId>373</CalcId>
+            <CalcId>303</CalcId>
+            <CalcId>304</CalcId>
+            <CalcId>305</CalcId>
+            <CalcId>306</CalcId>
+            <CalcId>307</CalcId>
             <Msg>Amenyniben az Azonosítási mezőcsoport  Művelet mezőjében a  Megszüntetés (T) kerül jelölésre, úgy aa Pénzforgalmi adatok, a Cégvezető adata, a Kapcsolattartók, a Nyilatkozatok, a Biztosíték adatok, a Csatolt iratok, a Tevékenység Végzés helye, a Kapacitások, az Anyagkísérő okmány aláírói, a Kapcsolattartók, a Nyitvatartási idő mezőcsoportok egyike sem tölthető ki.  (Hibakód=&lt;M102&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
@@ -4067,243 +4072,235 @@
             <CalcId>100335</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="25" msgLevel="warning">
-            <CalcId>303</CalcId>
-            <CalcId>304</CalcId>
-            <CalcId>305</CalcId>
-            <CalcId>306</CalcId>
-            <CalcId>307</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>365</CalcId>
             <Msg>A Koncesszori alvállalkozói szerződés érvényességének vége mező kitöltésre került, de az abban megadott dátum, nem lehet korábbi, mint a Hitelesítés mezőcsoport Dátum mezőjében megadott dátum!  (Hibakód=&lt;M054&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>298</CalcId>
             <Msg>A Művelet mező nem került kitöltésre.  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="fatalerror">
+        <Message id="27" msgLevel="fatalerror">
             <CalcId>53</CalcId>
             <Msg>Ha a Művelet mezőben Módosítás, vagy Megszüntetés került jelölésre, de az Érvényesség dátuma mező hibásan került kitöltésre.  (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="29" msgLevel="fatalerror">
+        <Message id="28" msgLevel="fatalerror">
             <CalcId>68</CalcId>
             <Msg>Ha a Művelet mezőben ÚJ kerül jelölésre, akkor az Érvényesség dátuma mezőt nem kell kitölteni.  (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="fatalerror">
+        <Message id="29" msgLevel="fatalerror">
             <CalcId>69</CalcId>
             <Msg>Ha a Művelet mezőben Módosítás, vagy Megszüntetés került jelölésre, akkor az Érvényesség dátuma mezőt ki kell tölteni.  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="30" msgLevel="fatalerror">
             <CalcId>345</CalcId>
             <Msg>A Művelet mezőben Új került jelölésre, de a Neve mező nem került kitöltésre.   (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="fatalerror">
+        <Message id="31" msgLevel="fatalerror">
             <CalcId>64</CalcId>
             <Msg>Amennyiben a Művelet mezőben az "Új", vagy a "Módosítás" művelet került jelölésre, úgy a  Gazdálkodási forma mező kitöltendő.  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="fatalerror">
+        <Message id="32" msgLevel="fatalerror">
             <CalcId>65</CalcId>
             <Msg>A Rövidített neve mező nem került kitöltésre.   (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="fatalerror">
+        <Message id="33" msgLevel="fatalerror">
             <CalcId>52</CalcId>
             <Msg>A megadott engedélyszám hibás.  (Hibakód=&lt;M150&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="fatalerror">
+        <Message id="34" msgLevel="fatalerror">
             <CalcId>66</CalcId>
             <Msg>Az Engedélyszám mező nem, vagy hibásan, hiányosan került kitöltésre, pedig  a Művelet mezőben a "Módosítás", vagy a "Megszüntetés" művelet került jelölésre.  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="fatalerror">
+        <Message id="35" msgLevel="fatalerror">
             <CalcId>67</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül jelölésre, akkor az Engedélyszám mezőt nem kell kitölteni.  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="fatalerror">
+        <Message id="36" msgLevel="fatalerror">
             <CalcId>70</CalcId>
             <Msg>A Tevékenység azonosítása mezőcsoportban a  Határon átnyúló tevékenység nem került jelölésre és az Azonosítás mezőcsoportban a Művelet mezőben az "Új" művelet került jelölésre, úgy  a Cégbírósági bejegyzés száma mező kitöltendő  (Hibakód=&lt;M151&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="fatalerror">
+        <Message id="37" msgLevel="fatalerror">
             <CalcId>71</CalcId>
             <Msg>A Tevékenység azonosítása mezőcsoportban a Határon átnyúló tevékenység   nem került jelölésre, és az Azonosítás mezőcsoportban a Művelet rovatban az "Új" művelet került jelölésre, úgy a (Cégbírósági bejegyzés) Kelte mező kitöltendő.  (Hibakód=&lt;M152&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="fatalerror">
+        <Message id="38" msgLevel="fatalerror">
             <CalcId>374</CalcId>
             <Msg>[Azonosítás mezőcsoport] A Cégbírósági bejegyzés Kelte  mezőben megadott dátum nem lehet későbbi, mint a nyomtatvány kitöltésének dátuma.  (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="fatalerror">
+        <Message id="39" msgLevel="fatalerror">
             <CalcId>375</CalcId>
             <Msg>A Tevékenység azonosítása mezőcsoportban a Határon átnyúló tevékenység   nem került jelölésre, és az Azonosítás mezőcsoportban a Művelet rovatban az "Új" művelet került jelölésre, úgy a (Cégbírósági bejegyzés) Kelte mező teljes hosszban kitöltendő.  (Hibakód=&lt;M153&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="fatalerror">
+        <Message id="40" msgLevel="fatalerror">
             <CalcId>376</CalcId>
             <Msg>A Határon átnyúló tevékenység  módja jelölésre került, és a Művelet rovatban az ÚJ, vagy a Módosítás került jelölésre, de a Kelte mezőben megadott dátum későbbi, mint a kitöltés aktuális dátuma.  (Hibakód=&lt;M154&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="fatalerror">
+        <Message id="41" msgLevel="fatalerror">
             <CalcId>51</CalcId>
             <Msg>Az adószám CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="43" msgLevel="fatalerror">
+        <Message id="42" msgLevel="fatalerror">
             <CalcId>344</CalcId>
             <Msg>Az adószám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="44" msgLevel="fatalerror">
+        <Message id="43" msgLevel="fatalerror">
             <CalcId>372</CalcId>
             <Msg>Az adószám kitöltése kötelező!  (Hibakód=&lt;M149&gt;)</Msg>
         </Message>
-        <Message id="45" msgLevel="warning">
+        <Message id="44" msgLevel="warning">
             <CalcId>357</CalcId>
             <Msg>A Közösségi adószám mezőt jelölni kell, ha az adószám közösségi státuszú  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="46" msgLevel="fatalerror">
+        <Message id="45" msgLevel="fatalerror">
             <CalcId>347</CalcId>
             <Msg>Az Irányítószám mező kitöltendő.   (Hibakód=&lt;M015&gt;)</Msg>
         </Message>
-        <Message id="47" msgLevel="fatalerror">
+        <Message id="46" msgLevel="fatalerror">
             <CalcId>349</CalcId>
             <Msg>A Város/község mező kitöltendő.   (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="48" msgLevel="fatalerror">
+        <Message id="47" msgLevel="fatalerror">
             <CalcId>351</CalcId>
             <Msg>Az Út/utca mező kitöltendő.  (Hibakód=&lt;M017&gt;)</Msg>
         </Message>
-        <Message id="49" msgLevel="fatalerror">
+        <Message id="48" msgLevel="fatalerror">
             <CalcId>353</CalcId>
             <Msg>A Hsz. (Házszám) mező kitöltendő.   (Hibakód=&lt;M018&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="fatalerror">
+        <Message id="49" msgLevel="fatalerror">
             <CalcId>80</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, úgy a Levelezési címnél az Irányítószám mező kitöltendő.  (Hibakód=&lt;M019&gt;)</Msg>
         </Message>
-        <Message id="51" msgLevel="fatalerror">
+        <Message id="50" msgLevel="fatalerror">
             <CalcId>81</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, úgy a Levelezési címnél a Város/község mező kitöltendő.  (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
-        <Message id="52" msgLevel="fatalerror">
+        <Message id="51" msgLevel="fatalerror">
             <CalcId>82</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, akkor a Levelezési címnél az Út/utca mező kitöltendő.  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
-        <Message id="53" msgLevel="fatalerror">
+        <Message id="52" msgLevel="fatalerror">
             <CalcId>83</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, úgya Levelezési címnél a Hsz. (Házszám) mező kitöltendő.  (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
-        <Message id="54" msgLevel="fatalerror">
+        <Message id="53" msgLevel="fatalerror">
             <CalcId>283</CalcId>
             <Msg>Amennyiben a Határon átnyúló tevékenység  módja jelölésre került, és a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, úgy a Letelepedés helye szerinti állam mező kitöltendő.  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="fatalerror">
+        <Message id="54" msgLevel="fatalerror">
             <CalcId>284</CalcId>
             <Msg>Amennyiben a Határon átnyúló tevékenység  módja jelölésre került, és a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, úgy a Szervezet nyilvántartásba vételi száma mező kitöltendő.  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
-        <Message id="56" msgLevel="fatalerror">
+        <Message id="55" msgLevel="fatalerror">
             <CalcId>285</CalcId>
             <Msg>A Határon átnyúló tevékenység  módja jelölésre került, és a Művelet mezőben az ÚJ, vagy a Módosítás került jelölésre, de a Szervezet nyilvántartásba vételének Kelte mezője nem került kitöltésre.  (Hibakód=&lt;M044&gt;)</Msg>
         </Message>
-        <Message id="57" msgLevel="fatalerror">
+        <Message id="56" msgLevel="fatalerror">
             <CalcId>362</CalcId>
             <Msg>A Határon átnyúló tevékenység  módja jelölésre került, és a Művelet rovatban az ÚJ, vagy a Módosítás került jelölésre, de a Szervezet nyilvántartásba vételének Kelte mezője nem került teljes hosszban kitöltésre.  (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
-        <Message id="58" msgLevel="fatalerror">
+        <Message id="57" msgLevel="fatalerror">
             <CalcId>363</CalcId>
             <Msg>A Határon átnyúló tevékenység  módja jelölésre került, és a Művelet rovatban az ÚJ, vagy a Módosítás került jelölésre, de a Kelte mezőben megadott dátum későbbi, mint a kitöltés aktuális dátuma.  (Hibakód=&lt;M046&gt;)</Msg>
         </Message>
-        <Message id="59" msgLevel="fatalerror">
+        <Message id="58" msgLevel="fatalerror">
             <CalcId>358</CalcId>
             <Msg>A Hivatkozott beküldési azonosító hibás. (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="60" msgLevel="fatalerror">
+        <Message id="59" msgLevel="fatalerror">
             <CalcId>359</CalcId>
             <Msg>A Hiánypótlás mező nem került jelölésre, de a Hivatkozott beküldési azonosító mező kitöltésre került.   (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
-        <Message id="61" msgLevel="fatalerror">
+        <Message id="60" msgLevel="fatalerror">
             <CalcId>360</CalcId>
             <Msg>A Hiánypótlás mező jelölésre került, de a Hivatkozott beküldési azonosító mező nem került kitöltésre.    (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
-        <Message id="62" msgLevel="fatalerror">
+        <Message id="61" msgLevel="fatalerror">
             <CalcId>361</CalcId>
             <Msg>A Hiánypótlás mező jelölésre került, de a Hivatkozott beküldési azonosító hibás.    (Hibakód=&lt;M032&gt;)</Msg>
         </Message>
-        <Message id="63" msgLevel="fatalerror">
+        <Message id="62" msgLevel="fatalerror">
             <CalcId>54</CalcId>
             <Msg>Az Azonosítás mezőcsoportban az Érvényesség dátuma mező hibásan került kitöltésre.  (Hibakód=&lt;M129&gt;)</Msg>
         </Message>
-        <Message id="64" msgLevel="fatalerror">
+        <Message id="63" msgLevel="fatalerror">
             <CalcId>84</CalcId>
             <Msg>Ha az Azonosítás mezőcsoport Művelet mezőjében Megszüntetés kerül jelölésre, akkor a Tevékenység azonosítása mezőcsoportban az Engedély lejártának ideje a környezetvédelmi hatóság által kiadott engedély érvényességétől eltérő kérelem esetén mezőt nem kell kitöltendő.  (Hibakód=&lt;M130&gt;)</Msg>
         </Message>
-        <Message id="65" msgLevel="fatalerror">
+        <Message id="64" msgLevel="fatalerror">
             <CalcId>366</CalcId>
             <Msg>Az Engedély lejártának ideje a környezetvédelmi hatóság által kiadott engedély érvényessétől eltérő kérelem esetén mező kitöltésre került, de az abban megadott dátum, nem lehet korábbi, mint a Hitelesítés mezőcsoport Dátum mezőjében megadott dátum!  (Hibakód=&lt;M055&gt;)</Msg>
         </Message>
-        <Message id="66" msgLevel="warning">
+        <Message id="65" msgLevel="warning">
             <CalcId>364</CalcId>
             <Msg>Az Engedély lejártának ideje mezőt ki kell kitölteni, ha a környezetvédelmi hatóság engedélyéhez képest rövidebb időre kéri az engedélyt kiállítani.  (Hibakód=&lt;M047&gt;)</Msg>
         </Message>
-        <Message id="67" msgLevel="fatalerror">
+        <Message id="66" msgLevel="fatalerror">
             <CalcId>85</CalcId>
             <Msg>Amennyiben az Azonosítás mezőcsoport Művelet mezőjében Új vagy Módosítás került jelölésre, úgy a Tevékenység azonosítása mezőcsoport  Tevékenység gyakorlásának módja mezője kitöltendő.  (Hibakód=&lt;M131&gt;)</Msg>
         </Message>
-        <Message id="68" msgLevel="fatalerror">
+        <Message id="67" msgLevel="fatalerror">
             <CalcId>287</CalcId>
             <Msg>A Határon átnyúló tevékenység módja jelölésre került, de a Tevékenység gyakorlásának módja mezőben a  Telephely fenntartásával folytatott tevékenység került jelölésre. Határon átnyúló tevékenység csak telephely fenntartása nélkül folytatható.  (Hibakód=&lt;M041&gt;)</Msg>
         </Message>
-        <Message id="69" msgLevel="fatalerror">
+        <Message id="68" msgLevel="fatalerror">
             <CalcId>354</CalcId>
             <Msg>A Helység mező kitöltendő.  (Hibakód=&lt;M051&gt;)</Msg>
         </Message>
-        <Message id="70" msgLevel="fatalerror">
+        <Message id="69" msgLevel="fatalerror">
             <CalcId>56</CalcId>
             <Msg>A Bejelentő azonosító mező mezőben feltüntett azonosító hibás.  (Hibakód=&lt;M057&gt;)</Msg>
         </Message>
-        <Message id="71" msgLevel="fatalerror">
+        <Message id="70" msgLevel="fatalerror">
             <CalcId>355</CalcId>
             <Msg>ABejelentő mező kitöltendő.  (Hibakód=&lt;M056&gt;)</Msg>
         </Message>
-        <Message id="72" msgLevel="fatalerror">
+        <Message id="71" msgLevel="fatalerror">
             <CalcId>89</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Neve mezője kitöltendő.  (Hibakód=&lt;M061&gt;)</Msg>
         </Message>
-        <Message id="73" msgLevel="fatalerror">
+        <Message id="72" msgLevel="fatalerror">
             <CalcId>90</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Születési helye mezője kitöltendő.  (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
-        <Message id="74" msgLevel="fatalerror">
+        <Message id="73" msgLevel="fatalerror">
             <CalcId>91</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Születési ideje mezője kitöltendő.  (Hibakód=&lt;M063&gt;)</Msg>
         </Message>
-        <Message id="75" msgLevel="fatalerror">
+        <Message id="74" msgLevel="fatalerror">
             <CalcId>92</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport  Anyja neve mezője kitöltendő.  (Hibakód=&lt;M064&gt;)</Msg>
         </Message>
-        <Message id="76" msgLevel="fatalerror">
+        <Message id="75" msgLevel="fatalerror">
             <CalcId>93</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Állampolgársága mezője kitöltendő.  (Hibakód=&lt;M065&gt;)</Msg>
         </Message>
-        <Message id="77" msgLevel="fatalerror">
+        <Message id="76" msgLevel="fatalerror">
             <CalcId>94</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Irányítószám mezője kitöltendő  (Hibakód=&lt;M066&gt;)</Msg>
         </Message>
-        <Message id="78" msgLevel="fatalerror">
+        <Message id="77" msgLevel="fatalerror">
             <CalcId>95</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Város/község mezője kitöltendő.  (Hibakód=&lt;M067&gt;)</Msg>
         </Message>
-        <Message id="79" msgLevel="fatalerror">
+        <Message id="78" msgLevel="fatalerror">
             <CalcId>96</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Közterület neve mezője kitöltendő.  (Hibakód=&lt;M068&gt;)</Msg>
         </Message>
-        <Message id="80" msgLevel="fatalerror">
+        <Message id="79" msgLevel="fatalerror">
             <CalcId>97</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Házszám mezője kitöltendő.  (Hibakód=&lt;M069&gt;)</Msg>
         </Message>
-        <Message id="81" msgLevel="fatalerror">
+        <Message id="80" msgLevel="fatalerror">
             <CalcId>98</CalcId>
             <Msg>Amennyiben a Művelet mezőben az ÚJ kerül megjelölésre, úgy a Cégvezető adatai mezőcsoport Adóazonosító jele mezője kitöltendő.  (Hibakód=&lt;M070&gt;)</Msg>
         </Message>
-        <Message id="82" msgLevel="fatalerror">
+        <Message id="81" msgLevel="fatalerror">
             <CalcId>286</CalcId>
             <Msg>Amennyiben a  Művelet mezőben az ÚJ került megjelölésre, és a Határon átnyúló tevékenység  módja jelölésre került, úgy a Cégvezető adatai mezőcsoport Útlevél száma mezője kitöltendő.  (Hibakód=&lt;M071&gt;)</Msg>
         </Message>
-        <Message id="83" msgLevel="fatalerror">
+        <Message id="82" msgLevel="fatalerror">
             <CalcId>310</CalcId>
             <CalcId>310</CalcId>
             <CalcId>310</CalcId>
@@ -4313,7 +4310,7 @@
             <CalcId>310</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban a Pénzintézet / biztosító társaság neve mező  kötelezően kitöltendő bankgarancia és biztosítói kötelezvény esetén! (Hibakód=&lt;M120&gt;)</Msg>
         </Message>
-        <Message id="84" msgLevel="fatalerror">
+        <Message id="83" msgLevel="fatalerror">
             <CalcId>313</CalcId>
             <CalcId>313</CalcId>
             <CalcId>313</CalcId>
@@ -4323,7 +4320,7 @@
             <CalcId>313</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban hibás a Pénzforgalmi Jelzőszáma mezőben megadott pénzforgalmi jelzőszám első 8 karaktere!  (Hibakód=&lt;M121&gt;)</Msg>
         </Message>
-        <Message id="85" msgLevel="warning">
+        <Message id="84" msgLevel="warning">
             <CalcId>314</CalcId>
             <CalcId>314</CalcId>
             <CalcId>314</CalcId>
@@ -4333,7 +4330,7 @@
             <CalcId>314</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban hibás a Pénzforgalmi Jelzőszáma mezőben megadott pénzforgalmi jelzőszám utolsó 16 karaktere!  (Hibakód=&lt;M122&gt;)</Msg>
         </Message>
-        <Message id="86" msgLevel="fatalerror">
+        <Message id="85" msgLevel="fatalerror">
             <CalcId>311</CalcId>
             <CalcId>311</CalcId>
             <CalcId>311</CalcId>
@@ -4343,140 +4340,140 @@
             <CalcId>311</CalcId>
             <Msg>A Biztosíték adatok mezőcsoportban bankgarancia és biztosítói kötelezvény esetén  az Érvényesség vége mező kitöltése kötelező.  (Hibakód=&lt;M123&gt;)</Msg>
         </Message>
-        <Message id="87" msgLevel="fatalerror">
+        <Message id="86" msgLevel="fatalerror">
             <CalcId>327</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Koncesszori fémkereskedelmi tevékenység jelölésre került, azonban a Telephely engedélyszáma mezőben nem koncesszori fémkereskedelmi engedélyszám került feltüntetésre.     (Hibakód=&lt;M139&gt;)</Msg>
         </Message>
-        <Message id="88" msgLevel="fatalerror">
+        <Message id="87" msgLevel="fatalerror">
             <CalcId>328</CalcId>
             <Msg>A mennyiben a Tevékenység végzésének helye mezőcsoport   Telephely engedélyszáma mezőben  koncesszori fémkereskedelmi engedélyszám került feltüntetésre, úgy a Koncesszori fémkereskedelmi tevékenységet jelölni kell.   (Hibakód=&lt;M140&gt;)</Msg>
         </Message>
-        <Message id="89" msgLevel="fatalerror">
+        <Message id="88" msgLevel="fatalerror">
             <CalcId>324</CalcId>
             <Msg>Amennyiben az Azonosítás mezőcsoport Engedélyszám mezője kitöltésre került és koncesszori fémkereskedelmi engedélyt igényel, úgy az Azonosítás mezőcsoport Művelet mezőjében a Módosítást kell jelölni.   (Hibakód=&lt;M141&gt;)</Msg>
         </Message>
-        <Message id="90" msgLevel="fatalerror">
+        <Message id="89" msgLevel="fatalerror">
             <CalcId>325</CalcId>
             <Msg>Amennyiben  a Tevékenység helye mezőcsoportban a Koncesszori fémkereskedői tevékenység jelölésre került, és az Azonosítás mezőcsoport Művelet mezőjében az Új vagy Módosítás került jelölésre úgy a Koncesszori alvállalkozói nyilvántartási száma mezője kitöltendő.        (Hibakód=&lt;M083&gt;)</Msg>
         </Message>
-        <Message id="91" msgLevel="fatalerror">
+        <Message id="90" msgLevel="fatalerror">
             <CalcId>326</CalcId>
             <Msg>A   Koncesszori fémkereskedelmi tevékenység és a Határon átnyúló tevékenység egszerre nem jelölhető.   (Hibakód=&lt;M142&gt;)</Msg>
         </Message>
-        <Message id="92" msgLevel="fatalerror">
+        <Message id="91" msgLevel="fatalerror">
             <CalcId>367</CalcId>
             <Msg>Amennyiben  a Tevékenység helye mezőcsoportban a Koncesszori fémkereskedői tevékenység jelölésre került, és az Azonosítás mezőcsoport Művelet mezőjében az Új vagy Módosítás került jelölésre úgy a Koncesszori alvállalkozói szerződés érvényességének vége mezője kitöltendő.  (Hibakód=&lt;M084&gt;)</Msg>
         </Message>
-        <Message id="93" msgLevel="fatalerror">
+        <Message id="92" msgLevel="fatalerror">
             <CalcId>368</CalcId>
             <Msg>Amennyiben  a Tevékenység helye mezőcsoportban a Koncesszori fémkereskedői tevékenység jelölésre került, és az Azonosítás mezőcsoport Művelet mezőjében az Új vagy Módosítás került jelölésre úgy a Koncesszori alvállalkozói szerződés érvényességének vége mezője teljes hosszban kitöltendő.  (Hibakód=&lt;M085&gt;)</Msg>
         </Message>
-        <Message id="94" msgLevel="fatalerror">
+        <Message id="93" msgLevel="fatalerror">
             <CalcId>369</CalcId>
             <Msg>Amennyiben  a Tevékenység helye mezőcsoportban a Koncesszori fémkereskedői tevékenység jelölésre került, úgy az Azonosítás mezőcsoport Koncesszori alvállalkozói szerződés érvényességének vége mezőjében megadott dátum nem lehet egyenlő, vagy korábbi, mint a kitöltés aktuális dátuma.  (Hibakód=&lt;M086&gt;)</Msg>
         </Message>
-        <Message id="95" msgLevel="fatalerror">
+        <Message id="94" msgLevel="fatalerror">
             <CalcId>106</CalcId>
             <Msg>A Tevékenység végzésének helye  mezőcsoportban új telephely csak akkor vihető fel, ha az Azonosítás mezőcsoport Művelet mezőjében az Új vagy Módosítás került jelölésre.  (Hibakód=&lt;M143&gt;)</Msg>
         </Message>
-        <Message id="96" msgLevel="fatalerror">
+        <Message id="95" msgLevel="fatalerror">
             <CalcId>107</CalcId>
             <Msg>A Tevékenység helye mezőcsoport Művelet mezőjében a Módosítás (M), vagy a Megszüntetés (T) akkor jelölhető, ha az Azonosítási mezőcsoport Művelet mezőjében Módosítás (M), vagy a Megszüntetés (T) került jelölésre.  (Hibakód=&lt;M082&gt;)</Msg>
         </Message>
-        <Message id="97" msgLevel="fatalerror">
+        <Message id="96" msgLevel="fatalerror">
             <CalcId>297</CalcId>
             <Msg>Amennyiben az Azonosítási mezőcsoport Művelet mezőjében az Új került jelölésre, úgy a Tevékenység végzés helye mezőcsoport Művelet mezője kitöltendő.   (Hibakód=&lt;M081&gt;)</Msg>
         </Message>
-        <Message id="98" msgLevel="fatalerror">
+        <Message id="97" msgLevel="fatalerror">
             <CalcId>308</CalcId>
             <Msg>Amennyiben a Tevékenység végzésének helye mezőcsoport, vagy a Kapacitások mezőcsoport, vagy az Anyagkísérő okmány aláírói mezőcsoport, vagy a Kapcsolattartók mezőcsoport, vagy a Nyitvatartási idő mezőcsoport bármelyik mezője kitöltésre kerül, akkor a Tevékenység helye Mezőcsoport Művelet mezőjéje is kitöltendő.  (Hibakód=&lt;M144&gt;)</Msg>
         </Message>
-        <Message id="99" msgLevel="fatalerror">
+        <Message id="98" msgLevel="fatalerror">
             <CalcId>103</CalcId>
             <Msg>Amennyiben az Azonosítás mezőcsoport Művelet mezőjében és a Tevékenység végzés helye mezőcsoport Művelet mezőjében egyaránt a Módosítás került jelölésre, úgy a Telephely engedélyszám mezője kitöltendő.  (Hibakód=&lt;M087&gt;)</Msg>
         </Message>
-        <Message id="100" msgLevel="fatalerror">
+        <Message id="99" msgLevel="fatalerror">
             <CalcId>104</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Művelet mezőjében az Új került jelölésre, úgy a Telephely engedélyszáma mező nem kitöltendő.  (Hibakód=&lt;M135&gt;)</Msg>
         </Message>
-        <Message id="101" msgLevel="fatalerror">
+        <Message id="100" msgLevel="fatalerror">
             <CalcId>370</CalcId>
             <Msg>A Tevékenység végzés helye mezőcsoport Művelet mezőjében Módosítás, vagy Megszüntetés került jelölésre! A Telephely engedélyszám mezőben megadott engedélyszám első 8 karakterének  egyeznie kell az Azonosítás mezőcsoport Engedélyszám mezőjében megadott engedélyszámmal.   (Hibakód=&lt;M088&gt;)</Msg>
         </Message>
-        <Message id="102" msgLevel="fatalerror">
+        <Message id="101" msgLevel="fatalerror">
             <CalcId>129</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a  Telephely irányítószáma mezőben  4 kerekterből álló  irányítószámot kell megadni.  (Hibakód=&lt;M137&gt;)</Msg>
         </Message>
-        <Message id="103" msgLevel="fatalerror">
+        <Message id="102" msgLevel="fatalerror">
             <CalcId>117</CalcId>
             <Msg>Amennyiben a Tevékenység végzés helye mezőcsoport  Művelet mezője kitöltésre került, úgy az Irányítószám mezője is kitöltendő.  (Hibakód=&lt;M089&gt;)</Msg>
         </Message>
-        <Message id="104" msgLevel="fatalerror">
+        <Message id="103" msgLevel="fatalerror">
             <CalcId>299</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Székhely és a Telephely irányítószáma mezők egyszerre nem tölthetők ki.   (Hibakód=&lt;M138&gt;)</Msg>
         </Message>
-        <Message id="105" msgLevel="fatalerror">
+        <Message id="104" msgLevel="fatalerror">
             <CalcId>118</CalcId>
             <Msg>Amennyiben a Tevékenység végzés helye mezőcsoport  Művelet mezője kitöltésre került, úgy a Város/község mezője is kitöltendő.  (Hibakód=&lt;M090&gt;)</Msg>
         </Message>
-        <Message id="106" msgLevel="fatalerror">
+        <Message id="105" msgLevel="fatalerror">
             <CalcId>300</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Székhely és a Telephely Város mezők egyszerre nem tölthetőek ki.   (Hibakód=&lt;M148&gt;)</Msg>
         </Message>
-        <Message id="107" msgLevel="fatalerror">
+        <Message id="106" msgLevel="fatalerror">
             <CalcId>119</CalcId>
             <Msg>Amennyiben a Tevékenység végzés helye mezőcsoport  Művelet mezője kitöltésre került, úgy az Utca/út mezője is kitöltendő.  (Hibakód=&lt;M091&gt;)</Msg>
         </Message>
-        <Message id="108" msgLevel="fatalerror">
+        <Message id="107" msgLevel="fatalerror">
             <CalcId>301</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Székhely és a Telephely utca mezők egyszerre nem tölthetőek ki.   (Hibakód=&lt;M147&gt;)</Msg>
         </Message>
-        <Message id="109" msgLevel="fatalerror">
+        <Message id="108" msgLevel="fatalerror">
             <CalcId>302</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Székhely és a Telephely házszáma mezők egyszerre nem tölthetők ki.   (Hibakód=&lt;M136&gt;)</Msg>
         </Message>
-        <Message id="110" msgLevel="fatalerror">
+        <Message id="109" msgLevel="fatalerror">
             <CalcId>122</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Tevékenység gyakorlásának módja mezőjében a Telephely fenntartása nélkül folytatott tevékenység került jelölésre, úgy a Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés kezdő dátuma nem kitöltendő.  (Hibakód=&lt;M134&gt;)</Msg>
         </Message>
-        <Message id="111" msgLevel="fatalerror">
+        <Message id="110" msgLevel="fatalerror">
             <CalcId>381</CalcId>
             <CalcId>382</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés határozott időtartamra kezdő és záró dátuma is kitöltendő. (Hibakód=&lt;M157&gt;)</Msg>
         </Message>
-        <Message id="112" msgLevel="fatalerror">
+        <Message id="111" msgLevel="fatalerror">
             <CalcId>384</CalcId>
             <Msg>Amennyiben a Tevékenység végzésének helye mezőcsoport  Művelet mezőjében UJ és a Tevékenység gyakorlásának módja mezőben I került kelölésre, úgy a Bérleti szerződés határozott időtartamra kezdő és záró dátuma, vagy a Bérleti szerződés határozatlan időtartamra mező, vagy a Saját tulajdoni hányad mező kitöltése szükséges. (Hibakód=&lt;M159&gt;)</Msg>
         </Message>
-        <Message id="113" msgLevel="fatalerror">
+        <Message id="112" msgLevel="fatalerror">
             <CalcId>123</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Tevékenység gyakorlásának módja mezőjében a Telephely fenntartása nélkül folytatott tevékenység került jelölésre, úgy a Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés záró dátuma nem kitöltendő.  (Hibakód=&lt;M133&gt;)</Msg>
         </Message>
-        <Message id="114" msgLevel="fatalerror">
+        <Message id="113" msgLevel="fatalerror">
             <CalcId>124</CalcId>
             <Msg>Amennyiben a Tevékenység azonosítása mezőcsoport Tevékenység gyakorlásának módja mezőjében a Telephely fenntartása nélkül folytatott tevékenység került jelölésre, úgy a Tevékenység végzésének helye mezőcsoportban a Bérleti szerződés határozatlan időtartamra jelölés nem alkalmazható.  (Hibakód=&lt;M132&gt;)</Msg>
         </Message>
-        <Message id="115" msgLevel="fatalerror">
+        <Message id="114" msgLevel="fatalerror">
             <CalcId>387</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban vagy a Bérleti szerződés határozott időtartamra dátum mezőit kell kitölteni, vagy a Bérleti szerződés határozatlan időtartamra mezőt kell jelölni! (Hibakód=&lt;M155&gt;)</Msg>
         </Message>
-        <Message id="116" msgLevel="fatalerror">
+        <Message id="115" msgLevel="fatalerror">
             <CalcId>108</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Saját tulajdoni hányad mezőben 0-100 közötti érték adható meg.  (Hibakód=&lt;M145&gt;)</Msg>
         </Message>
-        <Message id="117" msgLevel="fatalerror">
+        <Message id="116" msgLevel="fatalerror">
             <CalcId>125</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Saját tulajdoni hányad mező nem kitöltendő, ha a Tevékenség azonosítása mezőcsoportban a Tevékenység gyakorlásának módja mezőben a Telephely fenntartása nélkül folytatott tevékenység került jelölésre.   (Hibakód=&lt;M146&gt;)</Msg>
         </Message>
-        <Message id="118" msgLevel="fatalerror">
+        <Message id="117" msgLevel="fatalerror">
             <CalcId>385</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban vagy a Bérleti szerződés határozott időtartamra dátum mezőit, illetve a Bérleti szerződés határozatlan időtartamra mezőt vagy a Saját tulajdon esetén a tulajdoni hányad mezőt kell kitölteni.    (Hibakód=&lt;M156&gt;)</Msg>
         </Message>
-        <Message id="119" msgLevel="fatalerror">
+        <Message id="118" msgLevel="fatalerror">
             <CalcId>386</CalcId>
             <Msg>A Tevékenység végzésének helye mezőcsoportban a Saját tulajdoni hányad mezőt nem kell kitölteni, ha a Bérleti szerződés határozott időtartamra dátum mezői kitöltésre, vagy a Bérleti szerződés határozatlan időtartamra mező jelölésre kerül. (Hibakód=&lt;M158&gt;)</Msg>
         </Message>
-        <Message id="120" msgLevel="fatalerror">
+        <Message id="119" msgLevel="fatalerror">
             <CalcId>130</CalcId>
             <CalcId>130</CalcId>
             <CalcId>130</CalcId>
@@ -4506,7 +4503,7 @@
             <CalcId>130</CalcId>
             <Msg>A Kapacitások mezőcsoportban  a Kapacitás mennyisége mezőben 0-nál nagyobb mennyiséget kell megadni.  (Hibakód=&lt;M124&gt;)</Msg>
         </Message>
-        <Message id="121" msgLevel="fatalerror">
+        <Message id="120" msgLevel="fatalerror">
             <CalcId>289</CalcId>
             <CalcId>289</CalcId>
             <CalcId>289</CalcId>
@@ -4516,7 +4513,7 @@
             <CalcId>289</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás kezdete mezőben megadott óra. (Hibakód=&lt;M125&gt;)</Msg>
         </Message>
-        <Message id="122" msgLevel="fatalerror">
+        <Message id="121" msgLevel="fatalerror">
             <CalcId>290</CalcId>
             <CalcId>290</CalcId>
             <CalcId>290</CalcId>
@@ -4526,7 +4523,7 @@
             <CalcId>290</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás kezdete mezőben megadott perc.    (Hibakód=&lt;M126&gt;)</Msg>
         </Message>
-        <Message id="123" msgLevel="fatalerror">
+        <Message id="122" msgLevel="fatalerror">
             <CalcId>291</CalcId>
             <CalcId>291</CalcId>
             <CalcId>291</CalcId>
@@ -4536,7 +4533,7 @@
             <CalcId>291</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás vége mezőben megadott óra.    (Hibakód=&lt;M127&gt;)</Msg>
         </Message>
-        <Message id="124" msgLevel="fatalerror">
+        <Message id="123" msgLevel="fatalerror">
             <CalcId>292</CalcId>
             <CalcId>292</CalcId>
             <CalcId>292</CalcId>
@@ -4546,11 +4543,11 @@
             <CalcId>292</CalcId>
             <Msg>A Nyitvatartási idő mezőcsoportban hibás a Nyitva tartás vége mezőben megadott perc.    (Hibakód=&lt;M128&gt;)</Msg>
         </Message>
-        <Message id="125" msgLevel="fatalerror">
+        <Message id="124" msgLevel="fatalerror">
             <CalcId>330</CalcId>
             <Msg>A Dátum mező hibásan van kitöltve  (Hibakód=&lt;M053&gt;)</Msg>
         </Message>
-        <Message id="126" msgLevel="error">
+        <Message id="125" msgLevel="error">
             <CalcId>100340</CalcId>
             <CalcId>100341</CalcId>
             <CalcId>100346</CalcId>

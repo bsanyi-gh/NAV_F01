@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F01/1.30.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F01/1.31.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F01/1.30.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_F01/1.31.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -464,23 +464,6 @@
          <documentation>Pénzforgalmi adatok</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120262"
-                           type="tns:FieldGroup_NAV_F01_120262_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="3762">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -529,23 +512,6 @@
          <documentation>Biztosítékra vonatkozó adatok</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120303"
-                           type="tns:FieldGroup_NAV_F01_120303_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="693">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -570,23 +536,6 @@
          <documentation>Csatolt okiratokra vonatkozó adatok</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120215"
-                           type="tns:FieldGroup_NAV_F01_120215_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="3465">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -1555,27 +1504,6 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_F01_120262_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0BXXXXB0102ZA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (F1_LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
-      </all>
-   </complexType>
    <complexType name="FieldGroup_NAV_F01_120020_Type">
       <annotation>
          <documentation>Kapcsolattartók adatai</documentation>
@@ -1748,27 +1676,6 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_F01_120303_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0DXXXXB0102ZA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (F3_LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
-      </all>
-   </complexType>
    <complexType name="FieldGroup_NAV_F01_120052_Type">
       <annotation>
          <documentation>Csatolt okiratokra vonatkozó adatok</documentation>
@@ -1818,46 +1725,11 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_F01_120215_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0EXXXXB0102ZA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (F4_LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
-      </all>
-   </complexType>
    <complexType name="FieldGroup_NAV_F01_120130_Type">
       <annotation>
          <documentation>Tevékenység végzés helye</documentation>
       </annotation>
       <all>
-         <element name="Field_0FXXXXB0102ZA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (F5_LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0FXXXXC0106ZA"
                   minOccurs="0"
                   type="tns:Enum_NAV_F01_0A0001E0121ZA"
